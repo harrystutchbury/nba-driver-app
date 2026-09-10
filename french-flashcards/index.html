@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartes — French vocabulary flashcards</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%87%AB%F0%9F%87%B7%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>Cartes</h1>
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" data-view="study" aria-selected="true">Study</button>
+    <button class="tab" role="tab" data-view="quiz" aria-selected="false">Quiz</button>
+    <button class="tab" role="tab" data-view="browse" aria-selected="false">Browse</button>
+    <button class="tab" role="tab" data-view="stats" aria-selected="false">Stats</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ------------------------------------------------------------ Study -->
+  <section id="view-study" class="view">
+    <div class="controls">
+      <label>Words
+        <select id="range">
+          <option value="0-250">1–250</option>
+          <option value="0-500">1–500</option>
+          <option value="0-1000">1–1000</option>
+          <option value="0-2100" selected>All</option>
+          <option value="250-500">251–500</option>
+          <option value="500-1000">501–1000</option>
+          <option value="1000-1500">1001–1500</option>
+          <option value="1500-2100">1501–end</option>
+        </select>
+      </label>
+      <label>Type
+        <select id="pos">
+          <option value="">Any</option>
+          <option value="n">Nouns</option>
+          <option value="v">Verbs</option>
+          <option value="adj">Adjectives</option>
+          <option value="adv">Adverbs</option>
+          <option value="phr">Phrases</option>
+        </select>
+      </label>
+      <label>Direction
+        <select id="direction">
+          <option value="fr-en">French → English</option>
+          <option value="en-fr">English → French</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="dueOnly"> Due only</label>
+    </div>
+
+    <div id="cardStage">
+      <div class="card" id="card" tabindex="0" aria-live="polite">
+        <div class="card-meta"><span id="cardRank"></span><span id="cardPos"></span></div>
+        <div class="card-prompt" id="cardPrompt">—</div>
+        <div class="card-answer" id="cardAnswer" hidden></div>
+        <button class="speak" id="speak" title="Pronounce (S)" aria-label="Pronounce">🔊</button>
+      </div>
+
+      <div class="actions" id="revealRow">
+        <button class="btn primary" id="reveal">Reveal <kbd>space</kbd></button>
+      </div>
+
+      <div class="actions grade" id="gradeRow" hidden>
+        <button class="btn again" data-grade="0">Again <kbd>1</kbd></button>
+        <button class="btn hard"  data-grade="1">Hard <kbd>2</kbd></button>
+        <button class="btn good"  data-grade="2">Good <kbd>3</kbd></button>
+        <button class="btn easy"  data-grade="3">Easy <kbd>4</kbd></button>
+      </div>
+
+      <p class="queue" id="queueInfo"></p>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------- Quiz -->
+  <section id="view-quiz" class="view" hidden>
+    <div class="controls">
+      <label>Words
+        <select id="quizRange">
+          <option value="0-250">1–250</option>
+          <option value="0-500">1–500</option>
+          <option value="0-1000">1–1000</option>
+          <option value="0-2100" selected>All</option>
+        </select>
+      </label>
+      <label>Direction
+        <select id="quizDirection">
+          <option value="fr-en">French → English</option>
+          <option value="en-fr">English → French</option>
+        </select>
+      </label>
+      <button class="btn" id="quizRestart">Restart</button>
+    </div>
+
+    <div class="quiz">
+      <p class="quiz-score" id="quizScore"></p>
+      <div class="quiz-prompt" id="quizPrompt">—</div>
+      <div class="quiz-options" id="quizOptions"></div>
+      <p class="quiz-feedback" id="quizFeedback"></p>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------------- Browse -->
+  <section id="view-browse" class="view" hidden>
+    <div class="controls">
+      <input type="search" id="search" placeholder="Search French or English…" autocomplete="off">
+      <label>Type
+        <select id="browsePos">
+          <option value="">Any</option>
+          <option value="n">Nouns</option>
+          <option value="v">Verbs</option>
+          <option value="adj">Adjectives</option>
+          <option value="adv">Adverbs</option>
+          <option value="phr">Phrases</option>
+        </select>
+      </label>
+      <span class="count" id="browseCount"></span>
+    </div>
+    <table class="list">
+      <thead><tr><th>#</th><th>French</th><th>English</th><th>Type</th><th>Status</th></tr></thead>
+      <tbody id="browseBody"></tbody>
+    </table>
+    <button class="btn" id="browseMore" hidden>Show more</button>
+  </section>
+
+  <!-- ------------------------------------------------------------ Stats -->
+  <section id="view-stats" class="view" hidden>
+    <div class="stat-grid" id="statGrid"></div>
+    <h2>Progress by band</h2>
+    <div id="bands"></div>
+    <h2>Data</h2>
+    <p class="muted">Progress is stored in this browser only. Nothing is uploaded.</p>
+    <div class="controls">
+      <button class="btn" id="exportBtn">Export progress</button>
+      <button class="btn danger" id="resetBtn">Reset progress</button>
+    </div>
+    <textarea id="exportBox" hidden readonly rows="4"></textarea>
+  </section>
+</main>
+
+<script src="data/words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
