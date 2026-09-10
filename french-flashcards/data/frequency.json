@@ -1,0 +1,8258 @@
+{
+"Nouvel An": {
+"count": 3262,
+"exact": false
+},
+"Noël": {
+"count": 35489,
+"exact": true
+},
+"Pâques": {
+"count": 1864,
+"exact": true
+},
+"abandonner": {
+"count": 46003,
+"exact": true
+},
+"abeille": {
+"count": 3754,
+"exact": true
+},
+"abonnement": {
+"count": 769,
+"exact": true
+},
+"absent": {
+"count": 5770,
+"exact": true
+},
+"absolument": {
+"count": 31103,
+"exact": true
+},
+"absurde": {
+"count": 5883,
+"exact": true
+},
+"accent": {
+"count": 5110,
+"exact": true
+},
+"accepter": {
+"count": 57318,
+"exact": true
+},
+"accident": {
+"count": 36635,
+"exact": true
+},
+"accompagner": {
+"count": 20968,
+"exact": true
+},
+"accord": {
+"count": 316630,
+"exact": true
+},
+"accueil": {
+"count": 5523,
+"exact": true
+},
+"accueillir": {
+"count": 10079,
+"exact": true
+},
+"achat": {
+"count": 3607,
+"exact": true
+},
+"acheter": {
+"count": 83980,
+"exact": true
+},
+"acide": {
+"count": 3960,
+"exact": true
+},
+"acier": {
+"count": 4155,
+"exact": true
+},
+"acteur": {
+"count": 18256,
+"exact": true
+},
+"action": {
+"count": 22949,
+"exact": true
+},
+"actuel": {
+"count": 6086,
+"exact": true
+},
+"addition": {
+"count": 2413,
+"exact": true
+},
+"additionner": {
+"count": 442,
+"exact": true
+},
+"adjectif": {
+"count": 354,
+"exact": true
+},
+"adorer": {
+"count": 79587,
+"exact": true
+},
+"adresse": {
+"count": 23902,
+"exact": true
+},
+"adulte": {
+"count": 14672,
+"exact": true
+},
+"adverbe": {
+"count": 64,
+"exact": true
+},
+"affreux": {
+"count": 9759,
+"exact": true
+},
+"afin que": {
+"count": 3575,
+"exact": false
+},
+"agence": {
+"count": 10206,
+"exact": true
+},
+"agriculteur": {
+"count": 558,
+"exact": true
+},
+"agriculture": {
+"count": 989,
+"exact": true
+},
+"agréable": {
+"count": 12240,
+"exact": true
+},
+"aide": {
+"count": 102777,
+"exact": true
+},
+"aider": {
+"count": 303512,
+"exact": true
+},
+"aigle": {
+"count": 3136,
+"exact": true
+},
+"aiguille": {
+"count": 5340,
+"exact": true
+},
+"ail": {
+"count": 1589,
+"exact": true
+},
+"aile": {
+"count": 9596,
+"exact": true
+},
+"ailleurs": {
+"count": 33452,
+"exact": true
+},
+"aimer": {
+"count": 514026,
+"exact": true
+},
+"ainsi": {
+"count": 53523,
+"exact": true
+},
+"air": {
+"count": 151080,
+"exact": true
+},
+"ajouter": {
+"count": 14147,
+"exact": true
+},
+"algorithme": {
+"count": 1223,
+"exact": true
+},
+"aller": {
+"count": 2920553,
+"exact": true
+},
+"aller-retour": {
+"count": 13453,
+"exact": false
+},
+"allocation": {
+"count": 682,
+"exact": true
+},
+"allumer": {
+"count": 17013,
+"exact": true
+},
+"alors": {
+"count": 542173,
+"exact": true
+},
+"altitude": {
+"count": 2303,
+"exact": true
+},
+"amande": {
+"count": 894,
+"exact": true
+},
+"amateur": {
+"count": 4998,
+"exact": true
+},
+"amende": {
+"count": 3127,
+"exact": true
+},
+"amer": {
+"count": 2511,
+"exact": true
+},
+"ami": {
+"count": 274952,
+"exact": true
+},
+"amitié": {
+"count": 10337,
+"exact": true
+},
+"amour": {
+"count": 105825,
+"exact": true
+},
+"amoureux": {
+"count": 34770,
+"exact": true
+},
+"amusant": {
+"count": 13975,
+"exact": true
+},
+"améliorer": {
+"count": 10185,
+"exact": true
+},
+"an": {
+"count": 262971,
+"exact": true
+},
+"analyse": {
+"count": 9891,
+"exact": true
+},
+"ananas": {
+"count": 963,
+"exact": true
+},
+"ancien": {
+"count": 37971,
+"exact": true
+},
+"angle": {
+"count": 6702,
+"exact": true
+},
+"animal": {
+"count": 27184,
+"exact": true
+},
+"anniversaire": {
+"count": 32991,
+"exact": true
+},
+"annonce": {
+"count": 10620,
+"exact": true
+},
+"annoncer": {
+"count": 23274,
+"exact": true
+},
+"annuel": {
+"count": 2258,
+"exact": true
+},
+"annuler": {
+"count": 19171,
+"exact": true
+},
+"année": {
+"count": 114583,
+"exact": true
+},
+"août": {
+"count": 3236,
+"exact": true
+},
+"apparaître": {
+"count": 13013,
+"exact": true
+},
+"appareil": {
+"count": 15584,
+"exact": true
+},
+"appareil photo": {
+"count": 3896,
+"exact": false
+},
+"appartement": {
+"count": 24908,
+"exact": true
+},
+"appartenir": {
+"count": 26166,
+"exact": true
+},
+"appeler": {
+"count": 343780,
+"exact": true
+},
+"applaudissement": {
+"count": 2907,
+"exact": true
+},
+"apporter": {
+"count": 52242,
+"exact": true
+},
+"apprendre": {
+"count": 108770,
+"exact": true
+},
+"approcher": {
+"count": 40367,
+"exact": true
+},
+"approximatif": {
+"count": 378,
+"exact": true
+},
+"appétit": {
+"count": 4925,
+"exact": true
+},
+"après": {
+"count": 250383,
+"exact": true
+},
+"après-midi": {
+"count": 2272,
+"exact": false
+},
+"araignée": {
+"count": 3824,
+"exact": true
+},
+"arbitre": {
+"count": 2155,
+"exact": true
+},
+"arbre": {
+"count": 20423,
+"exact": true
+},
+"arc-en-ciel": {
+"count": 674,
+"exact": false
+},
+"architecte": {
+"count": 2357,
+"exact": true
+},
+"argent": {
+"count": 159513,
+"exact": true
+},
+"argument": {
+"count": 3438,
+"exact": true
+},
+"armoire": {
+"count": 2564,
+"exact": true
+},
+"armée": {
+"count": 34462,
+"exact": true
+},
+"arriver": {
+"count": 421311,
+"exact": true
+},
+"arriver à": {
+"count": 105327,
+"exact": false
+},
+"arrivée": {
+"count": 28914,
+"exact": true
+},
+"arrêt": {
+"count": 15010,
+"exact": true
+},
+"arrêter": {
+"count": 313183,
+"exact": true
+},
+"art": {
+"count": 16746,
+"exact": true
+},
+"article": {
+"count": 16461,
+"exact": true
+},
+"artiste": {
+"count": 12382,
+"exact": true
+},
+"ascenseur": {
+"count": 8534,
+"exact": true
+},
+"assaisonnement": {
+"count": 152,
+"exact": true
+},
+"assemblée": {
+"count": 2236,
+"exact": true
+},
+"assez": {
+"count": 132619,
+"exact": true
+},
+"assiette": {
+"count": 5113,
+"exact": true
+},
+"assistant": {
+"count": 14020,
+"exact": true
+},
+"association": {
+"count": 4731,
+"exact": true
+},
+"assurance": {
+"count": 11756,
+"exact": true
+},
+"attaquer": {
+"count": 58863,
+"exact": true
+},
+"atteindre": {
+"count": 24890,
+"exact": true
+},
+"attendre": {
+"count": 397457,
+"exact": true
+},
+"attention": {
+"count": 84022,
+"exact": true
+},
+"attirer": {
+"count": 21655,
+"exact": true
+},
+"attitude": {
+"count": 6519,
+"exact": true
+},
+"attraper": {
+"count": 37987,
+"exact": true
+},
+"au": {
+"count": 1109359,
+"exact": true
+},
+"au lieu de": {
+"count": 11961,
+"exact": false
+},
+"au moins": {
+"count": 38275,
+"exact": false
+},
+"au revoir": {
+"count": 21515,
+"exact": false
+},
+"aucun": {
+"count": 93134,
+"exact": true
+},
+"augmenter": {
+"count": 11324,
+"exact": true
+},
+"aujourd'hui": {
+"count": 100,
+"exact": false
+},
+"auparavant": {
+"count": 6165,
+"exact": true
+},
+"aussi": {
+"count": 427827,
+"exact": true
+},
+"automne": {
+"count": 3457,
+"exact": true
+},
+"autorisation": {
+"count": 6519,
+"exact": true
+},
+"autre": {
+"count": 546441,
+"exact": true
+},
+"autrefois": {
+"count": 5090,
+"exact": true
+},
+"avaler": {
+"count": 9432,
+"exact": true
+},
+"avancer": {
+"count": 52564,
+"exact": true
+},
+"avant": {
+"count": 272706,
+"exact": true
+},
+"avantage": {
+"count": 9425,
+"exact": true
+},
+"avec": {
+"count": 1256800,
+"exact": true
+},
+"avenir": {
+"count": 20364,
+"exact": true
+},
+"avertissement": {
+"count": 4560,
+"exact": true
+},
+"avion": {
+"count": 49895,
+"exact": true
+},
+"avis": {
+"count": 42822,
+"exact": true
+},
+"avocat": {
+"count": 46686,
+"exact": true
+},
+"avoir": {
+"count": 12736714,
+"exact": true
+},
+"avoir besoin de": {
+"count": 82361,
+"exact": false
+},
+"avoir envie de": {
+"count": 14215,
+"exact": false
+},
+"avoir l'air": {
+"count": 37092,
+"exact": false
+},
+"avoir lieu": {
+"count": 11961,
+"exact": false
+},
+"avoir mal": {
+"count": 54971,
+"exact": false
+},
+"avoir peur de": {
+"count": 34957,
+"exact": false
+},
+"avoir raison": {
+"count": 38284,
+"exact": false
+},
+"avoir tort": {
+"count": 5373,
+"exact": false
+},
+"avouer": {
+"count": 19050,
+"exact": true
+},
+"avril": {
+"count": 4218,
+"exact": true
+},
+"aéroport": {
+"count": 11444,
+"exact": true
+},
+"bagage": {
+"count": 7378,
+"exact": true
+},
+"bague": {
+"count": 11440,
+"exact": true
+},
+"baguette": {
+"count": 2261,
+"exact": true
+},
+"baisser": {
+"count": 20434,
+"exact": true
+},
+"baleine": {
+"count": 3482,
+"exact": true
+},
+"balle": {
+"count": 42962,
+"exact": true
+},
+"ballon": {
+"count": 9211,
+"exact": true
+},
+"banane": {
+"count": 3860,
+"exact": true
+},
+"banlieue": {
+"count": 2097,
+"exact": true
+},
+"banque": {
+"count": 23171,
+"exact": true
+},
+"bar": {
+"count": 28722,
+"exact": true
+},
+"base de données": {
+"count": 3428,
+"exact": false
+},
+"bateau": {
+"count": 34870,
+"exact": true
+},
+"batterie": {
+"count": 5860,
+"exact": true
+},
+"battre": {
+"count": 78996,
+"exact": true
+},
+"bavarder": {
+"count": 3266,
+"exact": true
+},
+"beau": {
+"count": 173205,
+"exact": true
+},
+"beaucoup": {
+"count": 211787,
+"exact": true
+},
+"berger": {
+"count": 2909,
+"exact": true
+},
+"besoin": {
+"count": 334595,
+"exact": true
+},
+"beurre": {
+"count": 6002,
+"exact": true
+},
+"bibliothèque": {
+"count": 7001,
+"exact": true
+},
+"bien": {
+"count": 1443553,
+"exact": true
+},
+"bien entendu": {
+"count": 26944,
+"exact": false
+},
+"bien que": {
+"count": 359532,
+"exact": false
+},
+"bien sûr": {
+"count": 67761,
+"exact": false
+},
+"bientôt": {
+"count": 54494,
+"exact": true
+},
+"bijou": {
+"count": 8007,
+"exact": true
+},
+"billet": {
+"count": 19906,
+"exact": true
+},
+"billetterie": {
+"count": 71,
+"exact": true
+},
+"biologie": {
+"count": 1430,
+"exact": true
+},
+"bizarre": {
+"count": 50412,
+"exact": true
+},
+"bière": {
+"count": 25288,
+"exact": true
+},
+"blanc": {
+"count": 52617,
+"exact": true
+},
+"blesser": {
+"count": 50335,
+"exact": true
+},
+"blessure": {
+"count": 17397,
+"exact": true
+},
+"blessé": {
+"count": 34269,
+"exact": true
+},
+"bleu": {
+"count": 27426,
+"exact": true
+},
+"blé": {
+"count": 3977,
+"exact": true
+},
+"boire": {
+"count": 158401,
+"exact": true
+},
+"bois": {
+"count": 38577,
+"exact": true
+},
+"boisson": {
+"count": 7932,
+"exact": true
+},
+"bol": {
+"count": 5551,
+"exact": true
+},
+"bon": {
+"count": 744127,
+"exact": true
+},
+"bon marché": {
+"count": 10838,
+"exact": false
+},
+"bonbon": {
+"count": 8276,
+"exact": true
+},
+"bonheur": {
+"count": 15746,
+"exact": true
+},
+"bonjour": {
+"count": 156301,
+"exact": true
+},
+"bonne nuit": {
+"count": 38947,
+"exact": false
+},
+"bonsoir": {
+"count": 35996,
+"exact": true
+},
+"bord": {
+"count": 26297,
+"exact": true
+},
+"botte": {
+"count": 8095,
+"exact": true
+},
+"bouche": {
+"count": 24030,
+"exact": true
+},
+"boue": {
+"count": 4246,
+"exact": true
+},
+"boulanger": {
+"count": 739,
+"exact": true
+},
+"boulangerie": {
+"count": 1029,
+"exact": true
+},
+"boussole": {
+"count": 1065,
+"exact": true
+},
+"bouteille": {
+"count": 17615,
+"exact": true
+},
+"bouton": {
+"count": 10615,
+"exact": true
+},
+"boîte": {
+"count": 30002,
+"exact": true
+},
+"boîte de nuit": {
+"count": 7500,
+"exact": false
+},
+"branche": {
+"count": 5678,
+"exact": true
+},
+"brancher": {
+"count": 11125,
+"exact": true
+},
+"bras": {
+"count": 40381,
+"exact": true
+},
+"brevet": {
+"count": 1282,
+"exact": true
+},
+"briller": {
+"count": 13715,
+"exact": true
+},
+"brique": {
+"count": 3501,
+"exact": true
+},
+"brosse": {
+"count": 3303,
+"exact": true
+},
+"brouillard": {
+"count": 2722,
+"exact": true
+},
+"bruit": {
+"count": 24475,
+"exact": true
+},
+"bruyant": {
+"count": 2496,
+"exact": true
+},
+"brûler": {
+"count": 31907,
+"exact": true
+},
+"budget": {
+"count": 4964,
+"exact": true
+},
+"bug": {
+"count": 1483,
+"exact": true
+},
+"bureau": {
+"count": 74092,
+"exact": true
+},
+"bus": {
+"count": 16280,
+"exact": true
+},
+"but": {
+"count": 27202,
+"exact": true
+},
+"bâiller": {
+"count": 318,
+"exact": true
+},
+"bébé": {
+"count": 95419,
+"exact": true
+},
+"bénéfice": {
+"count": 3904,
+"exact": true
+},
+"bénévole": {
+"count": 1343,
+"exact": true
+},
+"béton": {
+"count": 2427,
+"exact": true
+},
+"bête": {
+"count": 25078,
+"exact": true
+},
+"bœuf": {
+"count": 2046,
+"exact": true
+},
+"c'est-à-dire": {
+"count": 146638,
+"exact": false
+},
+"cabinet": {
+"count": 9906,
+"exact": true
+},
+"cacher": {
+"count": 68748,
+"exact": true
+},
+"cadeau": {
+"count": 37697,
+"exact": true
+},
+"café": {
+"count": 45583,
+"exact": true
+},
+"cage": {
+"count": 7578,
+"exact": true
+},
+"cahier": {
+"count": 1742,
+"exact": true
+},
+"caisse": {
+"count": 10562,
+"exact": true
+},
+"caissier": {
+"count": 1051,
+"exact": true
+},
+"calcul": {
+"count": 4429,
+"exact": true
+},
+"calculer": {
+"count": 3282,
+"exact": true
+},
+"calendrier": {
+"count": 2426,
+"exact": true
+},
+"calme": {
+"count": 46565,
+"exact": true
+},
+"calmement": {
+"count": 1760,
+"exact": true
+},
+"camion": {
+"count": 20842,
+"exact": true
+},
+"campagne": {
+"count": 14163,
+"exact": true
+},
+"campagne électorale": {
+"count": 157,
+"exact": false
+},
+"camping": {
+"count": 1919,
+"exact": true
+},
+"canapé": {
+"count": 7355,
+"exact": true
+},
+"canard": {
+"count": 5684,
+"exact": true
+},
+"candidat": {
+"count": 7638,
+"exact": true
+},
+"candidature": {
+"count": 1762,
+"exact": true
+},
+"capitale": {
+"count": 3822,
+"exact": true
+},
+"capteur": {
+"count": 1536,
+"exact": true
+},
+"car": {
+"count": 94921,
+"exact": true
+},
+"caractère": {
+"count": 5687,
+"exact": true
+},
+"carotte": {
+"count": 2545,
+"exact": true
+},
+"carrefour": {
+"count": 988,
+"exact": true
+},
+"carrière": {
+"count": 16775,
+"exact": true
+},
+"carré": {
+"count": 3580,
+"exact": true
+},
+"carte": {
+"count": 52971,
+"exact": true
+},
+"carte bancaire": {
+"count": 700,
+"exact": false
+},
+"carte des vins": {
+"count": 282,
+"exact": false
+},
+"carte postale": {
+"count": 328,
+"exact": false
+},
+"carte à jouer": {
+"count": 13242,
+"exact": false
+},
+"carton": {
+"count": 4899,
+"exact": true
+},
+"casque": {
+"count": 4914,
+"exact": true
+},
+"casquette": {
+"count": 2773,
+"exact": true
+},
+"casser": {
+"count": 46510,
+"exact": true
+},
+"casserole": {
+"count": 1299,
+"exact": true
+},
+"cathédrale": {
+"count": 1074,
+"exact": true
+},
+"cause": {
+"count": 76874,
+"exact": true
+},
+"caution": {
+"count": 5082,
+"exact": true
+},
+"cave": {
+"count": 6181,
+"exact": true
+},
+"ce": {
+"count": 2533544,
+"exact": true
+},
+"ceinture": {
+"count": 8378,
+"exact": true
+},
+"cellule": {
+"count": 14703,
+"exact": true
+},
+"celui": {
+"count": 69179,
+"exact": true
+},
+"celui-ci": {
+"count": 754,
+"exact": false
+},
+"celui-là": {
+"count": 17294,
+"exact": false
+},
+"cendre": {
+"count": 4809,
+"exact": true
+},
+"cent": {
+"count": 11632,
+"exact": true
+},
+"centre": {
+"count": 25887,
+"exact": true
+},
+"cependant": {
+"count": 8833,
+"exact": true
+},
+"cercle": {
+"count": 7042,
+"exact": true
+},
+"cerf": {
+"count": 1897,
+"exact": true
+},
+"cerise": {
+"count": 2246,
+"exact": true
+},
+"certain": {
+"count": 57686,
+"exact": true
+},
+"certainement": {
+"count": 18354,
+"exact": true
+},
+"certains": {
+"count": 35311,
+"exact": true
+},
+"cerveau": {
+"count": 24788,
+"exact": true
+},
+"chacun": {
+"count": 24467,
+"exact": true
+},
+"chaise": {
+"count": 12016,
+"exact": true
+},
+"chaleur": {
+"count": 8825,
+"exact": true
+},
+"chambre": {
+"count": 80832,
+"exact": true
+},
+"chameau": {
+"count": 1605,
+"exact": true
+},
+"champ": {
+"count": 17325,
+"exact": true
+},
+"champignon": {
+"count": 3283,
+"exact": true
+},
+"championnat": {
+"count": 3065,
+"exact": true
+},
+"chance": {
+"count": 131330,
+"exact": true
+},
+"change": {
+"count": 27260,
+"exact": true
+},
+"changement": {
+"count": 15981,
+"exact": true
+},
+"changer": {
+"count": 143118,
+"exact": true
+},
+"chanson": {
+"count": 31583,
+"exact": true
+},
+"chanter": {
+"count": 41501,
+"exact": true
+},
+"chanteur": {
+"count": 5872,
+"exact": true
+},
+"chantier": {
+"count": 3533,
+"exact": true
+},
+"chapeau": {
+"count": 14671,
+"exact": true
+},
+"chapitre": {
+"count": 4749,
+"exact": true
+},
+"charger": {
+"count": 42533,
+"exact": true
+},
+"charges": {
+"count": 4380,
+"exact": true
+},
+"chariot": {
+"count": 4223,
+"exact": true
+},
+"charité": {
+"count": 4521,
+"exact": true
+},
+"chat": {
+"count": 26308,
+"exact": true
+},
+"chaton": {
+"count": 2352,
+"exact": true
+},
+"chaud": {
+"count": 36287,
+"exact": true
+},
+"chauffage": {
+"count": 1803,
+"exact": true
+},
+"chauffeur": {
+"count": 9869,
+"exact": true
+},
+"chaussette": {
+"count": 4949,
+"exact": true
+},
+"chaussure": {
+"count": 20790,
+"exact": true
+},
+"chef": {
+"count": 70704,
+"exact": true
+},
+"chemin": {
+"count": 43484,
+"exact": true
+},
+"chemise": {
+"count": 11499,
+"exact": true
+},
+"cher": {
+"count": 62051,
+"exact": true
+},
+"chercher": {
+"count": 203625,
+"exact": true
+},
+"chercheur": {
+"count": 2061,
+"exact": true
+},
+"cheval": {
+"count": 34074,
+"exact": true
+},
+"cheveu": {
+"count": 36114,
+"exact": true
+},
+"chez": {
+"count": 218436,
+"exact": true
+},
+"chien": {
+"count": 61542,
+"exact": true
+},
+"chiffre": {
+"count": 9330,
+"exact": true
+},
+"chimie": {
+"count": 2234,
+"exact": true
+},
+"chiot": {
+"count": 3041,
+"exact": true
+},
+"chocolat": {
+"count": 11370,
+"exact": true
+},
+"choisir": {
+"count": 63400,
+"exact": true
+},
+"choix": {
+"count": 51014,
+"exact": true
+},
+"choquer": {
+"count": 6225,
+"exact": true
+},
+"chose": {
+"count": 653532,
+"exact": true
+},
+"chou": {
+"count": 8555,
+"exact": true
+},
+"chuchoter": {
+"count": 1986,
+"exact": true
+},
+"château": {
+"count": 9446,
+"exact": true
+},
+"chèque": {
+"count": 11000,
+"exact": true
+},
+"chèvre": {
+"count": 3692,
+"exact": true
+},
+"chômage": {
+"count": 2428,
+"exact": true
+},
+"ciel": {
+"count": 28062,
+"exact": true
+},
+"cinq": {
+"count": 54092,
+"exact": true
+},
+"cinquante": {
+"count": 2683,
+"exact": true
+},
+"cinéma": {
+"count": 13309,
+"exact": true
+},
+"ciseaux": {
+"count": 2429,
+"exact": true
+},
+"citoyen": {
+"count": 8651,
+"exact": true
+},
+"citron": {
+"count": 3559,
+"exact": true
+},
+"clair": {
+"count": 48906,
+"exact": true
+},
+"classer": {
+"count": 32424,
+"exact": true
+},
+"clavier": {
+"count": 1174,
+"exact": true
+},
+"client": {
+"count": 45465,
+"exact": true
+},
+"climat": {
+"count": 1836,
+"exact": true
+},
+"climatisation": {
+"count": 536,
+"exact": true
+},
+"cliquer": {
+"count": 568,
+"exact": true
+},
+"clou": {
+"count": 3503,
+"exact": true
+},
+"clé": {
+"count": 38254,
+"exact": true
+},
+"clé USB": {
+"count": 257,
+"exact": false
+},
+"clôture": {
+"count": 2390,
+"exact": true
+},
+"cochon": {
+"count": 9998,
+"exact": true
+},
+"code": {
+"count": 22115,
+"exact": true
+},
+"code postal": {
+"count": 613,
+"exact": false
+},
+"coiffeur": {
+"count": 3139,
+"exact": true
+},
+"colis": {
+"count": 2480,
+"exact": true
+},
+"collaborateur": {
+"count": 1312,
+"exact": true
+},
+"collaborer": {
+"count": 2044,
+"exact": true
+},
+"collection": {
+"count": 5493,
+"exact": true
+},
+"coller": {
+"count": 17434,
+"exact": true
+},
+"collier": {
+"count": 7359,
+"exact": true
+},
+"colline": {
+"count": 6018,
+"exact": true
+},
+"collègue": {
+"count": 13051,
+"exact": true
+},
+"colonne": {
+"count": 3992,
+"exact": true
+},
+"colère": {
+"count": 30054,
+"exact": true
+},
+"combien": {
+"count": 113220,
+"exact": true
+},
+"commande": {
+"count": 15025,
+"exact": true
+},
+"comme": {
+"count": 864987,
+"exact": true
+},
+"commencer": {
+"count": 161352,
+"exact": true
+},
+"comment": {
+"count": 528569,
+"exact": true
+},
+"commentaire": {
+"count": 5410,
+"exact": true
+},
+"commerce": {
+"count": 5487,
+"exact": true
+},
+"comparer": {
+"count": 8697,
+"exact": true
+},
+"complet": {
+"count": 13324,
+"exact": true
+},
+"compliment": {
+"count": 5269,
+"exact": true
+},
+"compliqué": {
+"count": 15734,
+"exact": true
+},
+"complètement": {
+"count": 32058,
+"exact": true
+},
+"comportement": {
+"count": 9570,
+"exact": true
+},
+"comporter": {
+"count": 7808,
+"exact": true
+},
+"comprendre": {
+"count": 293264,
+"exact": true
+},
+"comptable": {
+"count": 3519,
+"exact": true
+},
+"compte": {
+"count": 86784,
+"exact": true
+},
+"compte utilisateur": {
+"count": 246,
+"exact": false
+},
+"compter": {
+"count": 120951,
+"exact": true
+},
+"compétence": {
+"count": 4104,
+"exact": true
+},
+"concert": {
+"count": 10589,
+"exact": true
+},
+"conclusion": {
+"count": 5230,
+"exact": true
+},
+"concombre": {
+"count": 752,
+"exact": true
+},
+"concurrent": {
+"count": 2635,
+"exact": true
+},
+"condition": {
+"count": 13524,
+"exact": true
+},
+"conduire": {
+"count": 57086,
+"exact": true
+},
+"confiance": {
+"count": 67060,
+"exact": true
+},
+"confiance en soi": {
+"count": 1917,
+"exact": false
+},
+"confidentialité": {
+"count": 1212,
+"exact": true
+},
+"confirmer": {
+"count": 16494,
+"exact": true
+},
+"confiture": {
+"count": 1779,
+"exact": true
+},
+"conflit": {
+"count": 5274,
+"exact": true
+},
+"confortable": {
+"count": 4123,
+"exact": true
+},
+"congé": {
+"count": 7359,
+"exact": true
+},
+"conjugaison": {
+"count": 57,
+"exact": true
+},
+"connu": {
+"count": 32401,
+"exact": true
+},
+"conseil": {
+"count": 34091,
+"exact": true
+},
+"conseiller": {
+"count": 17550,
+"exact": true
+},
+"considérer": {
+"count": 17352,
+"exact": true
+},
+"construire": {
+"count": 22992,
+"exact": true
+},
+"conséquence": {
+"count": 8193,
+"exact": true
+},
+"contenir": {
+"count": 13894,
+"exact": true
+},
+"content": {
+"count": 60698,
+"exact": true
+},
+"continuer": {
+"count": 100521,
+"exact": true
+},
+"contrat": {
+"count": 18746,
+"exact": true
+},
+"contrat de location": {
+"count": 650,
+"exact": false
+},
+"contre": {
+"count": 108451,
+"exact": true
+},
+"contrôler": {
+"count": 51138,
+"exact": true
+},
+"copain": {
+"count": 45645,
+"exact": true
+},
+"copie": {
+"count": 9208,
+"exact": true
+},
+"copier": {
+"count": 11553,
+"exact": true
+},
+"corbeau": {
+"count": 2096,
+"exact": true
+},
+"corde": {
+"count": 11335,
+"exact": true
+},
+"corps": {
+"count": 82565,
+"exact": true
+},
+"correct": {
+"count": 9084,
+"exact": true
+},
+"coton": {
+"count": 2118,
+"exact": true
+},
+"cou": {
+"count": 13613,
+"exact": true
+},
+"coude": {
+"count": 3494,
+"exact": true
+},
+"couler": {
+"count": 14217,
+"exact": true
+},
+"couleur": {
+"count": 20462,
+"exact": true
+},
+"couloir": {
+"count": 9366,
+"exact": true
+},
+"coup de soleil": {
+"count": 7053,
+"exact": false
+},
+"coupe": {
+"count": 17113,
+"exact": true
+},
+"couper": {
+"count": 56748,
+"exact": true
+},
+"couple": {
+"count": 18877,
+"exact": true
+},
+"courage": {
+"count": 15930,
+"exact": true
+},
+"courageux": {
+"count": 9408,
+"exact": true
+},
+"courbe": {
+"count": 1408,
+"exact": true
+},
+"courgette": {
+"count": 244,
+"exact": true
+},
+"courir": {
+"count": 144804,
+"exact": true
+},
+"courriel": {
+"count": 374,
+"exact": true
+},
+"cours": {
+"count": 54886,
+"exact": true
+},
+"course": {
+"count": 24788,
+"exact": true
+},
+"cousin": {
+"count": 18199,
+"exact": true
+},
+"couteau": {
+"count": 18440,
+"exact": true
+},
+"coutume": {
+"count": 2415,
+"exact": true
+},
+"couverture": {
+"count": 14557,
+"exact": true
+},
+"couvrir": {
+"count": 28422,
+"exact": true
+},
+"coût": {
+"count": 2318,
+"exact": true
+},
+"coûter": {
+"count": 21106,
+"exact": true
+},
+"coûteux": {
+"count": 1005,
+"exact": true
+},
+"craindre": {
+"count": 36890,
+"exact": true
+},
+"cravate": {
+"count": 5078,
+"exact": true
+},
+"crayon": {
+"count": 3029,
+"exact": true
+},
+"crevette": {
+"count": 2739,
+"exact": true
+},
+"crier": {
+"count": 27812,
+"exact": true
+},
+"crime": {
+"count": 39778,
+"exact": true
+},
+"crise": {
+"count": 17506,
+"exact": true
+},
+"critique": {
+"count": 8916,
+"exact": true
+},
+"croire": {
+"count": 493467,
+"exact": true
+},
+"croisière": {
+"count": 2410,
+"exact": true
+},
+"croissance": {
+"count": 1881,
+"exact": true
+},
+"croissant": {
+"count": 1469,
+"exact": true
+},
+"croix": {
+"count": 5882,
+"exact": true
+},
+"cru": {
+"count": 36242,
+"exact": true
+},
+"crème": {
+"count": 8368,
+"exact": true
+},
+"crème solaire": {
+"count": 907,
+"exact": false
+},
+"créer": {
+"count": 35151,
+"exact": true
+},
+"cuillère": {
+"count": 2497,
+"exact": true
+},
+"cuir": {
+"count": 4167,
+"exact": true
+},
+"cuire": {
+"count": 8793,
+"exact": true
+},
+"cuisine": {
+"count": 25920,
+"exact": true
+},
+"cuisiner": {
+"count": 33511,
+"exact": true
+},
+"cuisinier": {
+"count": 4031,
+"exact": true
+},
+"cuit": {
+"count": 5001,
+"exact": true
+},
+"culture": {
+"count": 6835,
+"exact": true
+},
+"curieux": {
+"count": 10499,
+"exact": true
+},
+"câble": {
+"count": 6426,
+"exact": true
+},
+"célèbre": {
+"count": 12386,
+"exact": true
+},
+"côte": {
+"count": 12482,
+"exact": true
+},
+"côté": {
+"count": 91879,
+"exact": true
+},
+"cœur": {
+"count": 43691,
+"exact": true
+},
+"d'abord": {
+"count": 12659,
+"exact": false
+},
+"d'accord": {
+"count": 78795,
+"exact": false
+},
+"danger": {
+"count": 27590,
+"exact": true
+},
+"dangereux": {
+"count": 32161,
+"exact": true
+},
+"dans": {
+"count": 1508883,
+"exact": true
+},
+"danser": {
+"count": 50400,
+"exact": true
+},
+"date": {
+"count": 15793,
+"exact": true
+},
+"dauphin": {
+"count": 2148,
+"exact": true
+},
+"de": {
+"count": 8435682,
+"exact": true
+},
+"de plus en plus": {
+"count": 303630,
+"exact": false
+},
+"de rien": {
+"count": 159517,
+"exact": false
+},
+"dedans": {
+"count": 28714,
+"exact": true
+},
+"degré": {
+"count": 7658,
+"exact": true
+},
+"dehors": {
+"count": 67348,
+"exact": true
+},
+"demain": {
+"count": 116557,
+"exact": true
+},
+"demande": {
+"count": 106971,
+"exact": true
+},
+"demander": {
+"count": 308032,
+"exact": true
+},
+"demi": {
+"count": 11476,
+"exact": true
+},
+"dent": {
+"count": 20913,
+"exact": true
+},
+"dentiste": {
+"count": 3656,
+"exact": true
+},
+"depuis": {
+"count": 214022,
+"exact": true
+},
+"dernier": {
+"count": 188263,
+"exact": true
+},
+"derrière": {
+"count": 59059,
+"exact": true
+},
+"descendre": {
+"count": 51228,
+"exact": true
+},
+"dessert": {
+"count": 4950,
+"exact": true
+},
+"dessiner": {
+"count": 8352,
+"exact": true
+},
+"dessous": {
+"count": 9024,
+"exact": true
+},
+"dessus": {
+"count": 62027,
+"exact": true
+},
+"dette": {
+"count": 9235,
+"exact": true
+},
+"deux": {
+"count": 388269,
+"exact": true
+},
+"devant": {
+"count": 75940,
+"exact": true
+},
+"devenir": {
+"count": 138456,
+"exact": true
+},
+"devise": {
+"count": 1872,
+"exact": true
+},
+"devoir": {
+"count": 1211860,
+"exact": true
+},
+"dieu": {
+"count": 255049,
+"exact": true
+},
+"difficile": {
+"count": 52410,
+"exact": true
+},
+"différence": {
+"count": 17119,
+"exact": true
+},
+"différent": {
+"count": 52654,
+"exact": true
+},
+"dimanche": {
+"count": 12288,
+"exact": true
+},
+"diminuer": {
+"count": 3538,
+"exact": true
+},
+"diplôme": {
+"count": 6722,
+"exact": true
+},
+"dire": {
+"count": 1838074,
+"exact": true
+},
+"direct": {
+"count": 14038,
+"exact": true
+},
+"directeur": {
+"count": 24136,
+"exact": true
+},
+"direction": {
+"count": 15669,
+"exact": true
+},
+"diriger": {
+"count": 28640,
+"exact": true
+},
+"discipline": {
+"count": 2823,
+"exact": true
+},
+"discours": {
+"count": 13712,
+"exact": true
+},
+"discuter": {
+"count": 32377,
+"exact": true
+},
+"disparaître": {
+"count": 62744,
+"exact": true
+},
+"disponible": {
+"count": 6362,
+"exact": true
+},
+"disque dur": {
+"count": 2499,
+"exact": false
+},
+"distance": {
+"count": 11451,
+"exact": true
+},
+"distributeur": {
+"count": 3188,
+"exact": true
+},
+"diviser": {
+"count": 4669,
+"exact": true
+},
+"dix": {
+"count": 34151,
+"exact": true
+},
+"document": {
+"count": 9684,
+"exact": true
+},
+"doigt": {
+"count": 25162,
+"exact": true
+},
+"don": {
+"count": 26797,
+"exact": true
+},
+"donc": {
+"count": 281973,
+"exact": true
+},
+"donner": {
+"count": 330178,
+"exact": true
+},
+"donnée": {
+"count": 19578,
+"exact": true
+},
+"dont": {
+"count": 81842,
+"exact": true
+},
+"dormir": {
+"count": 89021,
+"exact": true
+},
+"dos": {
+"count": 31944,
+"exact": true
+},
+"dossier": {
+"count": 35653,
+"exact": true
+},
+"douane": {
+"count": 1797,
+"exact": true
+},
+"double": {
+"count": 17378,
+"exact": true
+},
+"doucement": {
+"count": 27137,
+"exact": true
+},
+"douceur": {
+"count": 3478,
+"exact": true
+},
+"douleur": {
+"count": 21122,
+"exact": true
+},
+"doute": {
+"count": 47950,
+"exact": true
+},
+"douter": {
+"count": 59648,
+"exact": true
+},
+"doux": {
+"count": 25443,
+"exact": true
+},
+"douze": {
+"count": 4939,
+"exact": true
+},
+"drap": {
+"count": 4429,
+"exact": true
+},
+"droit": {
+"count": 110988,
+"exact": true
+},
+"drôle": {
+"count": 49583,
+"exact": true
+},
+"du": {
+"count": 1337227,
+"exact": true
+},
+"dur": {
+"count": 83423,
+"exact": true
+},
+"durer": {
+"count": 49985,
+"exact": true
+},
+"dé": {
+"count": 4288,
+"exact": true
+},
+"débat": {
+"count": 4570,
+"exact": true
+},
+"début": {
+"count": 37759,
+"exact": true
+},
+"débutant": {
+"count": 2458,
+"exact": true
+},
+"décembre": {
+"count": 3209,
+"exact": true
+},
+"décevoir": {
+"count": 15727,
+"exact": true
+},
+"déchet": {
+"count": 3226,
+"exact": true
+},
+"décider": {
+"count": 62620,
+"exact": true
+},
+"décision": {
+"count": 30109,
+"exact": true
+},
+"découverte": {
+"count": 6063,
+"exact": true
+},
+"découvrir": {
+"count": 60110,
+"exact": true
+},
+"défaite": {
+"count": 3225,
+"exact": true
+},
+"défaut": {
+"count": 5466,
+"exact": true
+},
+"défendre": {
+"count": 21115,
+"exact": true
+},
+"défi": {
+"count": 5895,
+"exact": true
+},
+"définition": {
+"count": 2106,
+"exact": true
+},
+"dégoûtant": {
+"count": 6372,
+"exact": true
+},
+"déjeuner": {
+"count": 28482,
+"exact": true
+},
+"déjà": {
+"count": 214718,
+"exact": true
+},
+"délicieux": {
+"count": 11479,
+"exact": true
+},
+"déménager": {
+"count": 12246,
+"exact": true
+},
+"départ": {
+"count": 21129,
+"exact": true
+},
+"dépendre": {
+"count": 17909,
+"exact": true
+},
+"dépense": {
+"count": 4214,
+"exact": true
+},
+"député": {
+"count": 3604,
+"exact": true
+},
+"désagréable": {
+"count": 2867,
+"exact": true
+},
+"désert": {
+"count": 9345,
+"exact": true
+},
+"désir": {
+"count": 9700,
+"exact": true
+},
+"désirer": {
+"count": 13873,
+"exact": true
+},
+"désormais": {
+"count": 11107,
+"exact": true
+},
+"détail": {
+"count": 20092,
+"exact": true
+},
+"détester": {
+"count": 52732,
+"exact": true
+},
+"détruire": {
+"count": 43830,
+"exact": true
+},
+"développement": {
+"count": 3332,
+"exact": true
+},
+"développer": {
+"count": 8717,
+"exact": true
+},
+"déçu": {
+"count": 9020,
+"exact": true
+},
+"dîner": {
+"count": 47959,
+"exact": true
+},
+"eau": {
+"count": 78461,
+"exact": true
+},
+"eau minérale": {
+"count": 97,
+"exact": false
+},
+"effet": {
+"count": 42348,
+"exact": true
+},
+"effort": {
+"count": 12846,
+"exact": true
+},
+"effrayant": {
+"count": 7358,
+"exact": true
+},
+"elle": {
+"count": 1476885,
+"exact": true
+},
+"emballage": {
+"count": 1448,
+"exact": true
+},
+"emmener": {
+"count": 67875,
+"exact": true
+},
+"emploi": {
+"count": 11870,
+"exact": true
+},
+"emploi du temps": {
+"count": 2967,
+"exact": false
+},
+"employé": {
+"count": 15186,
+"exact": true
+},
+"emprunter": {
+"count": 11571,
+"exact": true
+},
+"empêcher": {
+"count": 37278,
+"exact": true
+},
+"en": {
+"count": 2925411,
+"exact": true
+},
+"en fait": {
+"count": 263741,
+"exact": false
+},
+"en tout cas": {
+"count": 25153,
+"exact": false
+},
+"en train de": {
+"count": 20521,
+"exact": false
+},
+"encore": {
+"count": 342386,
+"exact": true
+},
+"encourager": {
+"count": 6953,
+"exact": true
+},
+"enfant": {
+"count": 202288,
+"exact": true
+},
+"enfin": {
+"count": 75391,
+"exact": true
+},
+"engagement": {
+"count": 4892,
+"exact": true
+},
+"enlever": {
+"count": 52123,
+"exact": true
+},
+"ennui": {
+"count": 22394,
+"exact": true
+},
+"ennuyeux": {
+"count": 6932,
+"exact": true
+},
+"enquête": {
+"count": 27481,
+"exact": true
+},
+"enregistrer": {
+"count": 15016,
+"exact": true
+},
+"enseigner": {
+"count": 14107,
+"exact": true
+},
+"ensemble": {
+"count": 107139,
+"exact": true
+},
+"ensuite": {
+"count": 48619,
+"exact": true
+},
+"entendre": {
+"count": 239953,
+"exact": true
+},
+"enterrement": {
+"count": 7865,
+"exact": true
+},
+"entier": {
+"count": 26408,
+"exact": true
+},
+"entraînement": {
+"count": 8352,
+"exact": true
+},
+"entraîneur": {
+"count": 4122,
+"exact": true
+},
+"entre": {
+"count": 147420,
+"exact": true
+},
+"entreprise": {
+"count": 16704,
+"exact": true
+},
+"entrepôt": {
+"count": 5907,
+"exact": true
+},
+"entrer": {
+"count": 122493,
+"exact": true
+},
+"entretien": {
+"count": 8276,
+"exact": true
+},
+"entrée": {
+"count": 22914,
+"exact": true
+},
+"entrée principale": {
+"count": 1317,
+"exact": false
+},
+"enveloppe": {
+"count": 4448,
+"exact": true
+},
+"envie": {
+"count": 57929,
+"exact": true
+},
+"environnement": {
+"count": 4704,
+"exact": true
+},
+"envoyer": {
+"count": 123235,
+"exact": true
+},
+"erreur": {
+"count": 47816,
+"exact": true
+},
+"escale": {
+"count": 712,
+"exact": true
+},
+"escalier": {
+"count": 9526,
+"exact": true
+},
+"espace": {
+"count": 18094,
+"exact": true
+},
+"espoir": {
+"count": 21626,
+"exact": true
+},
+"esprit": {
+"count": 50654,
+"exact": true
+},
+"espèce": {
+"count": 31936,
+"exact": true
+},
+"espèces": {
+"count": 3840,
+"exact": true
+},
+"espérer": {
+"count": 107369,
+"exact": true
+},
+"essayer": {
+"count": 262011,
+"exact": true
+},
+"essence": {
+"count": 8804,
+"exact": true
+},
+"essentiel": {
+"count": 5636,
+"exact": true
+},
+"et": {
+"count": 4110855,
+"exact": true
+},
+"euro": {
+"count": 3774,
+"exact": true
+},
+"exact": {
+"count": 30346,
+"exact": true
+},
+"exactement": {
+"count": 59442,
+"exact": true
+},
+"examen": {
+"count": 14153,
+"exact": true
+},
+"excellent": {
+"count": 25010,
+"exact": true
+},
+"exception": {
+"count": 4778,
+"exact": true
+},
+"exceptionnel": {
+"count": 4206,
+"exact": true
+},
+"excessif": {
+"count": 1804,
+"exact": true
+},
+"excuse": {
+"count": 35607,
+"exact": true
+},
+"excusez-moi": {
+"count": 1995,
+"exact": false
+},
+"exemple": {
+"count": 24439,
+"exact": true
+},
+"exercice": {
+"count": 7581,
+"exact": true
+},
+"exister": {
+"count": 36809,
+"exact": true
+},
+"expert": {
+"count": 11390,
+"exact": true
+},
+"explication": {
+"count": 9080,
+"exact": true
+},
+"expliquer": {
+"count": 78960,
+"exact": true
+},
+"exposition": {
+"count": 3803,
+"exact": true
+},
+"expérience": {
+"count": 24386,
+"exact": true
+},
+"fabriquer": {
+"count": 14623,
+"exact": true
+},
+"facile": {
+"count": 52545,
+"exact": true
+},
+"facteur": {
+"count": 3702,
+"exact": true
+},
+"facture": {
+"count": 7618,
+"exact": true
+},
+"facultatif": {
+"count": 187,
+"exact": true
+},
+"faible": {
+"count": 18092,
+"exact": true
+},
+"faim": {
+"count": 30414,
+"exact": true
+},
+"faire": {
+"count": 2960724,
+"exact": true
+},
+"faire attention": {
+"count": 20916,
+"exact": false
+},
+"faire du sport": {
+"count": 2538,
+"exact": false
+},
+"faire la cuisine": {
+"count": 6162,
+"exact": false
+},
+"faire la queue": {
+"count": 2684,
+"exact": false
+},
+"faire le ménage": {
+"count": 1879,
+"exact": false
+},
+"faire les courses": {
+"count": 2276,
+"exact": false
+},
+"faire semblant": {
+"count": 2719,
+"exact": false
+},
+"falaise": {
+"count": 2442,
+"exact": true
+},
+"falloir": {
+"count": 398704,
+"exact": true
+},
+"famille": {
+"count": 142073,
+"exact": true
+},
+"farine": {
+"count": 1557,
+"exact": true
+},
+"fatigue": {
+"count": 3676,
+"exact": true
+},
+"fatigué": {
+"count": 21895,
+"exact": true
+},
+"faute": {
+"count": 51448,
+"exact": true
+},
+"fauteuil": {
+"count": 5794,
+"exact": true
+},
+"faux": {
+"count": 49399,
+"exact": true
+},
+"façon": {
+"count": 87391,
+"exact": true
+},
+"femme": {
+"count": 298987,
+"exact": true
+},
+"fenêtre": {
+"count": 23546,
+"exact": true
+},
+"fer": {
+"count": 9702,
+"exact": true
+},
+"ferme": {
+"count": 47215,
+"exact": true
+},
+"fermer": {
+"count": 95700,
+"exact": true
+},
+"fermé": {
+"count": 22950,
+"exact": true
+},
+"feu": {
+"count": 69384,
+"exact": true
+},
+"feu de camp": {
+"count": 7562,
+"exact": false
+},
+"feu rouge": {
+"count": 9172,
+"exact": false
+},
+"feuille": {
+"count": 7335,
+"exact": true
+},
+"fichier": {
+"count": 7387,
+"exact": true
+},
+"fierté": {
+"count": 4998,
+"exact": true
+},
+"fil": {
+"count": 149682,
+"exact": true
+},
+"file d'attente": {
+"count": 2481,
+"exact": false
+},
+"fille": {
+"count": 271960,
+"exact": true
+},
+"film": {
+"count": 65948,
+"exact": true
+},
+"fils": {
+"count": 134600,
+"exact": true
+},
+"fin": {
+"count": 78967,
+"exact": true
+},
+"finalement": {
+"count": 16958,
+"exact": true
+},
+"finir": {
+"count": 179232,
+"exact": true
+},
+"fièvre": {
+"count": 6206,
+"exact": true
+},
+"fleur": {
+"count": 23744,
+"exact": true
+},
+"fleuve": {
+"count": 3576,
+"exact": true
+},
+"flèche": {
+"count": 4437,
+"exact": true
+},
+"fois": {
+"count": 297685,
+"exact": true
+},
+"fonctionner": {
+"count": 24068,
+"exact": true
+},
+"fondre": {
+"count": 44615,
+"exact": true
+},
+"force": {
+"count": 47527,
+"exact": true
+},
+"forcer": {
+"count": 68179,
+"exact": true
+},
+"formation": {
+"count": 5353,
+"exact": true
+},
+"forme": {
+"count": 29766,
+"exact": true
+},
+"formulaire": {
+"count": 3545,
+"exact": true
+},
+"formule": {
+"count": 3791,
+"exact": true
+},
+"fort": {
+"count": 83453,
+"exact": true
+},
+"fortement": {
+"count": 1919,
+"exact": true
+},
+"forêt": {
+"count": 10620,
+"exact": true
+},
+"fou": {
+"count": 129409,
+"exact": true
+},
+"four": {
+"count": 4691,
+"exact": true
+},
+"fourchette": {
+"count": 1947,
+"exact": true
+},
+"fourmi": {
+"count": 2353,
+"exact": true
+},
+"fournisseur": {
+"count": 2125,
+"exact": true
+},
+"fragile": {
+"count": 4422,
+"exact": true
+},
+"frais": {
+"count": 18821,
+"exact": true
+},
+"fraise": {
+"count": 2513,
+"exact": true
+},
+"framboise": {
+"count": 654,
+"exact": true
+},
+"français": {
+"count": 18308,
+"exact": true
+},
+"frapper": {
+"count": 53155,
+"exact": true
+},
+"frigo": {
+"count": 5468,
+"exact": true
+},
+"frites": {
+"count": 3396,
+"exact": true
+},
+"froid": {
+"count": 33901,
+"exact": true
+},
+"froideur": {
+"count": 242,
+"exact": true
+},
+"fromage": {
+"count": 9264,
+"exact": true
+},
+"frontalier": {
+"count": 264,
+"exact": true
+},
+"frontière": {
+"count": 9729,
+"exact": true
+},
+"fruit": {
+"count": 10900,
+"exact": true
+},
+"frère": {
+"count": 111528,
+"exact": true
+},
+"fréquent": {
+"count": 3385,
+"exact": true
+},
+"fumée": {
+"count": 7007,
+"exact": true
+},
+"fusée": {
+"count": 3814,
+"exact": true
+},
+"futur": {
+"count": 22195,
+"exact": true
+},
+"fâché": {
+"count": 9597,
+"exact": true
+},
+"féliciter": {
+"count": 4999,
+"exact": true
+},
+"féminin": {
+"count": 5336,
+"exact": true
+},
+"février": {
+"count": 2572,
+"exact": true
+},
+"fête": {
+"count": 62447,
+"exact": true
+},
+"fête foraine": {
+"count": 168,
+"exact": false
+},
+"gagner": {
+"count": 103855,
+"exact": true
+},
+"gant": {
+"count": 8122,
+"exact": true
+},
+"garage": {
+"count": 9139,
+"exact": true
+},
+"garantie": {
+"count": 3815,
+"exact": true
+},
+"garder": {
+"count": 153550,
+"exact": true
+},
+"gare": {
+"count": 9465,
+"exact": true
+},
+"garçon": {
+"count": 81828,
+"exact": true
+},
+"gaz": {
+"count": 11070,
+"exact": true
+},
+"gel": {
+"count": 1372,
+"exact": true
+},
+"geler": {
+"count": 8140,
+"exact": true
+},
+"genou": {
+"count": 13870,
+"exact": true
+},
+"genre": {
+"count": 96588,
+"exact": true
+},
+"gens": {
+"count": 198558,
+"exact": true
+},
+"gentil": {
+"count": 60598,
+"exact": true
+},
+"girafe": {
+"count": 817,
+"exact": true
+},
+"glace": {
+"count": 20286,
+"exact": true
+},
+"glacier": {
+"count": 942,
+"exact": true
+},
+"glisser": {
+"count": 10892,
+"exact": true
+},
+"gouvernement": {
+"count": 22773,
+"exact": true
+},
+"goût": {
+"count": 16052,
+"exact": true
+},
+"goûter": {
+"count": 10441,
+"exact": true
+},
+"graine": {
+"count": 3838,
+"exact": true
+},
+"grammaire": {
+"count": 466,
+"exact": true
+},
+"grand": {
+"count": 209771,
+"exact": true
+},
+"grand-mère": {
+"count": 52038,
+"exact": false
+},
+"grand-père": {
+"count": 52442,
+"exact": false
+},
+"grandir": {
+"count": 23356,
+"exact": true
+},
+"grange": {
+"count": 3075,
+"exact": true
+},
+"graphique": {
+"count": 959,
+"exact": true
+},
+"gratuit": {
+"count": 9526,
+"exact": true
+},
+"gravité": {
+"count": 3065,
+"exact": true
+},
+"grenouille": {
+"count": 3356,
+"exact": true
+},
+"griffe": {
+"count": 2605,
+"exact": true
+},
+"grimper": {
+"count": 7057,
+"exact": true
+},
+"gris": {
+"count": 6160,
+"exact": true
+},
+"gros": {
+"count": 105261,
+"exact": true
+},
+"grossir": {
+"count": 2873,
+"exact": true
+},
+"grotte": {
+"count": 4041,
+"exact": true
+},
+"groupe": {
+"count": 41517,
+"exact": true
+},
+"grâce à": {
+"count": 8782,
+"exact": false
+},
+"grève": {
+"count": 3739,
+"exact": true
+},
+"guerre": {
+"count": 62821,
+"exact": true
+},
+"guichet": {
+"count": 930,
+"exact": true
+},
+"guide": {
+"count": 5910,
+"exact": true
+},
+"guérir": {
+"count": 14340,
+"exact": true
+},
+"gâteau": {
+"count": 17597,
+"exact": true
+},
+"gène": {
+"count": 2956,
+"exact": true
+},
+"général": {
+"count": 40173,
+"exact": true
+},
+"généreux": {
+"count": 6716,
+"exact": true
+},
+"géographie": {
+"count": 588,
+"exact": true
+},
+"gérer": {
+"count": 24526,
+"exact": true
+},
+"habiter": {
+"count": 24504,
+"exact": true
+},
+"habitude": {
+"count": 33611,
+"exact": true
+},
+"haine": {
+"count": 7414,
+"exact": true
+},
+"haricot": {
+"count": 3292,
+"exact": true
+},
+"hasard": {
+"count": 12453,
+"exact": true
+},
+"haut": {
+"count": 56435,
+"exact": true
+},
+"haut-parleur": {
+"count": 165,
+"exact": false
+},
+"hauteur": {
+"count": 5901,
+"exact": true
+},
+"hebdomadaire": {
+"count": 758,
+"exact": true
+},
+"herbe": {
+"count": 10522,
+"exact": true
+},
+"herbe aromatique": {
+"count": 24,
+"exact": false
+},
+"heure": {
+"count": 195795,
+"exact": true
+},
+"heureusement": {
+"count": 11511,
+"exact": true
+},
+"heureux": {
+"count": 79834,
+"exact": true
+},
+"hibou": {
+"count": 1034,
+"exact": true
+},
+"hier": {
+"count": 69937,
+"exact": true
+},
+"histoire": {
+"count": 114605,
+"exact": true
+},
+"hiver": {
+"count": 8268,
+"exact": true
+},
+"homme": {
+"count": 334587,
+"exact": true
+},
+"honnête": {
+"count": 20832,
+"exact": true
+},
+"honte": {
+"count": 23172,
+"exact": true
+},
+"horaire": {
+"count": 3657,
+"exact": true
+},
+"horloge": {
+"count": 3856,
+"exact": true
+},
+"huile": {
+"count": 6459,
+"exact": true
+},
+"huit": {
+"count": 19144,
+"exact": true
+},
+"humeur": {
+"count": 9554,
+"exact": true
+},
+"humide": {
+"count": 2786,
+"exact": true
+},
+"hypothèse": {
+"count": 3015,
+"exact": true
+},
+"hérisson": {
+"count": 259,
+"exact": true
+},
+"hésiter": {
+"count": 9103,
+"exact": true
+},
+"hôpital": {
+"count": 45254,
+"exact": true
+},
+"hôtel": {
+"count": 33499,
+"exact": true
+},
+"ici": {
+"count": 725494,
+"exact": true
+},
+"identifiant": {
+"count": 299,
+"exact": true
+},
+"identité": {
+"count": 14743,
+"exact": true
+},
+"idée": {
+"count": 138238,
+"exact": true
+},
+"il": {
+"count": 4025241,
+"exact": true
+},
+"il faut": {
+"count": 78255,
+"exact": false
+},
+"il y a": {
+"count": 330173,
+"exact": false
+},
+"illégal": {
+"count": 9009,
+"exact": true
+},
+"imaginer": {
+"count": 65628,
+"exact": true
+},
+"immeuble": {
+"count": 12143,
+"exact": true
+},
+"immédiatement": {
+"count": 16961,
+"exact": true
+},
+"important": {
+"count": 81562,
+"exact": true
+},
+"imprimante": {
+"count": 793,
+"exact": true
+},
+"imprimer": {
+"count": 3723,
+"exact": true
+},
+"impôt": {
+"count": 5104,
+"exact": true
+},
+"incendie": {
+"count": 8881,
+"exact": true
+},
+"incomplet": {
+"count": 851,
+"exact": true
+},
+"inconnu": {
+"count": 14350,
+"exact": true
+},
+"inconvénient": {
+"count": 1419,
+"exact": true
+},
+"indirect": {
+"count": 485,
+"exact": true
+},
+"industrie": {
+"count": 5125,
+"exact": true
+},
+"infirmier": {
+"count": 15428,
+"exact": true
+},
+"inflation": {
+"count": 384,
+"exact": true
+},
+"informaticien": {
+"count": 442,
+"exact": true
+},
+"information": {
+"count": 28701,
+"exact": true
+},
+"informatique": {
+"count": 3903,
+"exact": true
+},
+"ingrédient": {
+"count": 1993,
+"exact": true
+},
+"ingénieur": {
+"count": 4988,
+"exact": true
+},
+"injuste": {
+"count": 5912,
+"exact": true
+},
+"injustice": {
+"count": 1721,
+"exact": true
+},
+"innovation": {
+"count": 482,
+"exact": true
+},
+"inondation": {
+"count": 1134,
+"exact": true
+},
+"inquiet": {
+"count": 60342,
+"exact": true
+},
+"inquiétant": {
+"count": 1963,
+"exact": true
+},
+"insecte": {
+"count": 4889,
+"exact": true
+},
+"insister": {
+"count": 12480,
+"exact": true
+},
+"instable": {
+"count": 2806,
+"exact": true
+},
+"installer": {
+"count": 18778,
+"exact": true
+},
+"insuffisant": {
+"count": 985,
+"exact": true
+},
+"intelligence artificielle": {
+"count": 269,
+"exact": false
+},
+"intelligent": {
+"count": 24514,
+"exact": true
+},
+"interdiction": {
+"count": 1554,
+"exact": true
+},
+"interdire": {
+"count": 19398,
+"exact": true
+},
+"international": {
+"count": 6552,
+"exact": true
+},
+"interview": {
+"count": 5503,
+"exact": true
+},
+"introduction": {
+"count": 881,
+"exact": true
+},
+"intéressant": {
+"count": 28360,
+"exact": true
+},
+"intéresser": {
+"count": 62277,
+"exact": true
+},
+"intérêt": {
+"count": 27917,
+"exact": true
+},
+"inutile": {
+"count": 22870,
+"exact": true
+},
+"invention": {
+"count": 2975,
+"exact": true
+},
+"investissement": {
+"count": 3673,
+"exact": true
+},
+"invitation": {
+"count": 6932,
+"exact": true
+},
+"inviter": {
+"count": 53335,
+"exact": true
+},
+"invité": {
+"count": 34066,
+"exact": true
+},
+"jalousie": {
+"count": 3068,
+"exact": true
+},
+"jamais": {
+"count": 436873,
+"exact": true
+},
+"jambe": {
+"count": 29546,
+"exact": true
+},
+"jambon": {
+"count": 2485,
+"exact": true
+},
+"janvier": {
+"count": 3079,
+"exact": true
+},
+"jardin": {
+"count": 13428,
+"exact": true
+},
+"jardinier": {
+"count": 1891,
+"exact": true
+},
+"jaune": {
+"count": 8395,
+"exact": true
+},
+"je": {
+"count": 8308698,
+"exact": true
+},
+"jeter": {
+"count": 62418,
+"exact": true
+},
+"jeu": {
+"count": 69944,
+"exact": true
+},
+"jeu vidéo": {
+"count": 5995,
+"exact": false
+},
+"jeudi": {
+"count": 7471,
+"exact": true
+},
+"jeune": {
+"count": 92324,
+"exact": true
+},
+"joie": {
+"count": 14292,
+"exact": true
+},
+"joli": {
+"count": 64770,
+"exact": true
+},
+"jouer": {
+"count": 177014,
+"exact": true
+},
+"jouet": {
+"count": 7839,
+"exact": true
+},
+"joueur": {
+"count": 13961,
+"exact": true
+},
+"jour": {
+"count": 288759,
+"exact": true
+},
+"jour férié": {
+"count": 130,
+"exact": false
+},
+"journal": {
+"count": 31281,
+"exact": true
+},
+"journaliste": {
+"count": 12252,
+"exact": true
+},
+"juge": {
+"count": 28471,
+"exact": true
+},
+"juger": {
+"count": 42978,
+"exact": true
+},
+"juillet": {
+"count": 4324,
+"exact": true
+},
+"juin": {
+"count": 3900,
+"exact": true
+},
+"jungle": {
+"count": 4653,
+"exact": true
+},
+"jupe": {
+"count": 3059,
+"exact": true
+},
+"jurer": {
+"count": 41197,
+"exact": true
+},
+"jus": {
+"count": 8061,
+"exact": true
+},
+"jusque": {
+"count": 4904,
+"exact": true
+},
+"juste": {
+"count": 467241,
+"exact": true
+},
+"justice": {
+"count": 20770,
+"exact": true
+},
+"kangourou": {
+"count": 684,
+"exact": true
+},
+"kilo": {
+"count": 6681,
+"exact": true
+},
+"kilomètre": {
+"count": 8024,
+"exact": true
+},
+"laboratoire": {
+"count": 5816,
+"exact": true
+},
+"lac": {
+"count": 9888,
+"exact": true
+},
+"laid": {
+"count": 3623,
+"exact": true
+},
+"laine": {
+"count": 1495,
+"exact": true
+},
+"laisse": {
+"count": 101366,
+"exact": true
+},
+"laisser": {
+"count": 337999,
+"exact": true
+},
+"lait": {
+"count": 14051,
+"exact": true
+},
+"lampe": {
+"count": 6196,
+"exact": true
+},
+"lampe de poche": {
+"count": 1549,
+"exact": false
+},
+"lancer": {
+"count": 37906,
+"exact": true
+},
+"langue": {
+"count": 16974,
+"exact": true
+},
+"lapin": {
+"count": 10126,
+"exact": true
+},
+"large": {
+"count": 6783,
+"exact": true
+},
+"largeur": {
+"count": 425,
+"exact": true
+},
+"laver": {
+"count": 17041,
+"exact": true
+},
+"le": {
+"count": 5305591,
+"exact": true
+},
+"lent": {
+"count": 5460,
+"exact": true
+},
+"lentement": {
+"count": 6785,
+"exact": true
+},
+"lentille": {
+"count": 1588,
+"exact": true
+},
+"lequel": {
+"count": 21558,
+"exact": true
+},
+"lettre": {
+"count": 39873,
+"exact": true
+},
+"leur": {
+"count": 236536,
+"exact": true
+},
+"lever": {
+"count": 39566,
+"exact": true
+},
+"leçon": {
+"count": 14188,
+"exact": true
+},
+"liberté": {
+"count": 20857,
+"exact": true
+},
+"libre": {
+"count": 37256,
+"exact": true
+},
+"lien": {
+"count": 18888,
+"exact": true
+},
+"lien hypertexte": {
+"count": 3,
+"exact": false
+},
+"ligne": {
+"count": 35908,
+"exact": true
+},
+"lion": {
+"count": 7233,
+"exact": true
+},
+"lire": {
+"count": 127508,
+"exact": true
+},
+"lisse": {
+"count": 1002,
+"exact": true
+},
+"liste": {
+"count": 33357,
+"exact": true
+},
+"lit": {
+"count": 50808,
+"exact": true
+},
+"litre": {
+"count": 3095,
+"exact": true
+},
+"littérature": {
+"count": 2109,
+"exact": true
+},
+"livraison": {
+"count": 6142,
+"exact": true
+},
+"livre": {
+"count": 60266,
+"exact": true
+},
+"local": {
+"count": 11522,
+"exact": true
+},
+"locataire": {
+"count": 2351,
+"exact": true
+},
+"loger": {
+"count": 6363,
+"exact": true
+},
+"logiciel": {
+"count": 2724,
+"exact": true
+},
+"logique": {
+"count": 9782,
+"exact": true
+},
+"loi": {
+"count": 37365,
+"exact": true
+},
+"loin": {
+"count": 73779,
+"exact": true
+},
+"loisir": {
+"count": 1608,
+"exact": true
+},
+"long": {
+"count": 62309,
+"exact": true
+},
+"longer": {
+"count": 663,
+"exact": true
+},
+"longtemps": {
+"count": 88619,
+"exact": true
+},
+"longueur": {
+"count": 3532,
+"exact": true
+},
+"lorsque": {
+"count": 18327,
+"exact": true
+},
+"louer": {
+"count": 13099,
+"exact": true
+},
+"loup": {
+"count": 10796,
+"exact": true
+},
+"lourd": {
+"count": 12736,
+"exact": true
+},
+"loyer": {
+"count": 6121,
+"exact": true
+},
+"lui": {
+"count": 689708,
+"exact": true
+},
+"lumière": {
+"count": 34850,
+"exact": true
+},
+"lundi": {
+"count": 9958,
+"exact": true
+},
+"lune": {
+"count": 20659,
+"exact": true
+},
+"lunettes": {
+"count": 9487,
+"exact": true
+},
+"là": {
+"count": 643024,
+"exact": true
+},
+"lèvre": {
+"count": 10722,
+"exact": true
+},
+"légal": {
+"count": 7283,
+"exact": true
+},
+"léger": {
+"count": 10534,
+"exact": true
+},
+"légume": {
+"count": 4341,
+"exact": true
+},
+"machine": {
+"count": 23962,
+"exact": true
+},
+"magasin": {
+"count": 21961,
+"exact": true
+},
+"magnifique": {
+"count": 33248,
+"exact": true
+},
+"mai": {
+"count": 5733,
+"exact": true
+},
+"maigrir": {
+"count": 1192,
+"exact": true
+},
+"maillot de bain": {
+"count": 901,
+"exact": false
+},
+"main": {
+"count": 141915,
+"exact": true
+},
+"maintenant": {
+"count": 402585,
+"exact": true
+},
+"maire": {
+"count": 12838,
+"exact": true
+},
+"mais": {
+"count": 1641141,
+"exact": true
+},
+"maison": {
+"count": 193941,
+"exact": true
+},
+"malade": {
+"count": 47906,
+"exact": true
+},
+"maladie": {
+"count": 18318,
+"exact": true
+},
+"malgré": {
+"count": 13278,
+"exact": true
+},
+"malheur": {
+"count": 7980,
+"exact": true
+},
+"malheureusement": {
+"count": 13048,
+"exact": true
+},
+"manche": {
+"count": 5311,
+"exact": true
+},
+"manger": {
+"count": 127865,
+"exact": true
+},
+"manifestation": {
+"count": 2214,
+"exact": true
+},
+"manquer": {
+"count": 89570,
+"exact": true
+},
+"manquer à": {
+"count": 22392,
+"exact": false
+},
+"manteau": {
+"count": 8800,
+"exact": true
+},
+"marcher": {
+"count": 156649,
+"exact": true
+},
+"marché": {
+"count": 43353,
+"exact": true
+},
+"marché financier": {
+"count": 1576,
+"exact": false
+},
+"mardi": {
+"count": 7919,
+"exact": true
+},
+"mari": {
+"count": 75099,
+"exact": true
+},
+"mariage": {
+"count": 61832,
+"exact": true
+},
+"marin": {
+"count": 17287,
+"exact": true
+},
+"marque": {
+"count": 17688,
+"exact": true
+},
+"mars": {
+"count": 7704,
+"exact": true
+},
+"marteau": {
+"count": 3631,
+"exact": true
+},
+"marée": {
+"count": 2063,
+"exact": true
+},
+"masculin": {
+"count": 2936,
+"exact": true
+},
+"masse": {
+"count": 5675,
+"exact": true
+},
+"match": {
+"count": 21415,
+"exact": true
+},
+"mathématiques": {
+"count": 1107,
+"exact": true
+},
+"matin": {
+"count": 80883,
+"exact": true
+},
+"mauvais": {
+"count": 97748,
+"exact": true
+},
+"maïs": {
+"count": 2988,
+"exact": true
+},
+"me": {
+"count": 1446772,
+"exact": true
+},
+"melon": {
+"count": 1399,
+"exact": true
+},
+"mensonge": {
+"count": 19730,
+"exact": true
+},
+"mensuel": {
+"count": 714,
+"exact": true
+},
+"mentir": {
+"count": 69114,
+"exact": true
+},
+"menu": {
+"count": 4988,
+"exact": true
+},
+"mer": {
+"count": 22783,
+"exact": true
+},
+"merci": {
+"count": 471415,
+"exact": true
+},
+"mercredi": {
+"count": 5793,
+"exact": true
+},
+"message": {
+"count": 47006,
+"exact": true
+},
+"mesure": {
+"count": 13365,
+"exact": true
+},
+"mesurer": {
+"count": 16940,
+"exact": true
+},
+"mettre": {
+"count": 309017,
+"exact": true
+},
+"mettre en place": {
+"count": 21640,
+"exact": false
+},
+"meuble": {
+"count": 4478,
+"exact": true
+},
+"micro": {
+"count": 6110,
+"exact": true
+},
+"microscope": {
+"count": 825,
+"exact": true
+},
+"midi": {
+"count": 9091,
+"exact": true
+},
+"miel": {
+"count": 6833,
+"exact": true
+},
+"mien": {
+"count": 18458,
+"exact": true
+},
+"miette": {
+"count": 2145,
+"exact": true
+},
+"milieu": {
+"count": 23404,
+"exact": true
+},
+"mille": {
+"count": 15669,
+"exact": true
+},
+"milliard": {
+"count": 1852,
+"exact": true
+},
+"million": {
+"count": 12512,
+"exact": true
+},
+"mince": {
+"count": 13586,
+"exact": true
+},
+"ministre": {
+"count": 13541,
+"exact": true
+},
+"minuit": {
+"count": 9189,
+"exact": true
+},
+"minute": {
+"count": 129286,
+"exact": true
+},
+"miroir": {
+"count": 7684,
+"exact": true
+},
+"mise à jour": {
+"count": 5785,
+"exact": false
+},
+"mode": {
+"count": 12694,
+"exact": true
+},
+"moderne": {
+"count": 5781,
+"exact": true
+},
+"modifier": {
+"count": 5821,
+"exact": true
+},
+"modèle": {
+"count": 11285,
+"exact": true
+},
+"modéré": {
+"count": 539,
+"exact": true
+},
+"moi": {
+"count": 1048758,
+"exact": true
+},
+"mois": {
+"count": 94016,
+"exact": true
+},
+"moitié": {
+"count": 27938,
+"exact": true
+},
+"moment": {
+"count": 159666,
+"exact": true
+},
+"mon": {
+"count": 1195613,
+"exact": true
+},
+"monde": {
+"count": 280118,
+"exact": true
+},
+"monnaie": {
+"count": 6916,
+"exact": true
+},
+"montagne": {
+"count": 15739,
+"exact": true
+},
+"monter": {
+"count": 79780,
+"exact": true
+},
+"montre": {
+"count": 31476,
+"exact": true
+},
+"montrer": {
+"count": 105802,
+"exact": true
+},
+"monument": {
+"count": 1519,
+"exact": true
+},
+"morceau": {
+"count": 21077,
+"exact": true
+},
+"mot": {
+"count": 83104,
+"exact": true
+},
+"mot de passe": {
+"count": 20776,
+"exact": false
+},
+"moteur": {
+"count": 12749,
+"exact": true
+},
+"moteur de recherche": {
+"count": 3187,
+"exact": false
+},
+"motivation": {
+"count": 2465,
+"exact": true
+},
+"moto": {
+"count": 7362,
+"exact": true
+},
+"mou": {
+"count": 4018,
+"exact": true
+},
+"mouche": {
+"count": 5424,
+"exact": true
+},
+"mouillé": {
+"count": 5755,
+"exact": true
+},
+"mourir": {
+"count": 424381,
+"exact": true
+},
+"moustique": {
+"count": 1515,
+"exact": true
+},
+"moutarde": {
+"count": 1581,
+"exact": true
+},
+"mouton": {
+"count": 4262,
+"exact": true
+},
+"moyen": {
+"count": 58539,
+"exact": true
+},
+"moyenne": {
+"count": 4626,
+"exact": true
+},
+"mur": {
+"count": 28167,
+"exact": true
+},
+"muscle": {
+"count": 5110,
+"exact": true
+},
+"muscler": {
+"count": 6641,
+"exact": true
+},
+"musicien": {
+"count": 4451,
+"exact": true
+},
+"musique": {
+"count": 43689,
+"exact": true
+},
+"musée": {
+"count": 6762,
+"exact": true
+},
+"mutuelle": {
+"count": 1099,
+"exact": true
+},
+"myrtille": {
+"count": 877,
+"exact": true
+},
+"mâcher": {
+"count": 2327,
+"exact": true
+},
+"mère": {
+"count": 208153,
+"exact": true
+},
+"mètre": {
+"count": 14052,
+"exact": true
+},
+"mécanicien": {
+"count": 1477,
+"exact": true
+},
+"méchant": {
+"count": 24134,
+"exact": true
+},
+"médaille": {
+"count": 4939,
+"exact": true
+},
+"médecin": {
+"count": 38632,
+"exact": true
+},
+"médecine": {
+"count": 7541,
+"exact": true
+},
+"médicament": {
+"count": 14824,
+"exact": true
+},
+"médiocre": {
+"count": 1247,
+"exact": true
+},
+"mélanger": {
+"count": 9392,
+"exact": true
+},
+"mémoire": {
+"count": 17506,
+"exact": true
+},
+"métal": {
+"count": 5564,
+"exact": true
+},
+"méthode": {
+"count": 8197,
+"exact": true
+},
+"métier": {
+"count": 11127,
+"exact": true
+},
+"métro": {
+"count": 5086,
+"exact": true
+},
+"même": {
+"count": 426197,
+"exact": true
+},
+"mûr": {
+"count": 2661,
+"exact": true
+},
+"n'importe quoi": {
+"count": 26107,
+"exact": false
+},
+"nager": {
+"count": 10375,
+"exact": true
+},
+"nation": {
+"count": 7951,
+"exact": true
+},
+"national": {
+"count": 13385,
+"exact": true
+},
+"nature": {
+"count": 17445,
+"exact": true
+},
+"navigateur": {
+"count": 690,
+"exact": true
+},
+"naître": {
+"count": 27132,
+"exact": true
+},
+"ne": {
+"count": 5665518,
+"exact": true
+},
+"neige": {
+"count": 10614,
+"exact": true
+},
+"neiger": {
+"count": 11317,
+"exact": true
+},
+"nerveux": {
+"count": 17512,
+"exact": true
+},
+"nettoyer": {
+"count": 22577,
+"exact": true
+},
+"neuf": {
+"count": 28997,
+"exact": true
+},
+"neveu": {
+"count": 6124,
+"exact": true
+},
+"nez": {
+"count": 20807,
+"exact": true
+},
+"nid": {
+"count": 3969,
+"exact": true
+},
+"niveau": {
+"count": 22451,
+"exact": true
+},
+"nièce": {
+"count": 3988,
+"exact": true
+},
+"noir": {
+"count": 60145,
+"exact": true
+},
+"noix": {
+"count": 4665,
+"exact": true
+},
+"nom": {
+"count": 176490,
+"exact": true
+},
+"nombre": {
+"count": 15334,
+"exact": true
+},
+"nombreux": {
+"count": 14666,
+"exact": true
+},
+"non": {
+"count": 1290498,
+"exact": true
+},
+"normal": {
+"count": 40390,
+"exact": true
+},
+"note": {
+"count": 21051,
+"exact": true
+},
+"noter": {
+"count": 30047,
+"exact": true
+},
+"notre": {
+"count": 339810,
+"exact": true
+},
+"nourriture": {
+"count": 20155,
+"exact": true
+},
+"nous": {
+"count": 1504467,
+"exact": true
+},
+"nouveau": {
+"count": 252813,
+"exact": true
+},
+"nouvelle": {
+"count": 117678,
+"exact": true
+},
+"novembre": {
+"count": 3543,
+"exact": true
+},
+"nuage": {
+"count": 6745,
+"exact": true
+},
+"nuit": {
+"count": 164175,
+"exact": true
+},
+"nulle part": {
+"count": 5870,
+"exact": false
+},
+"numéro": {
+"count": 59601,
+"exact": true
+},
+"nécessaire": {
+"count": 19742,
+"exact": true
+},
+"objectif": {
+"count": 7815,
+"exact": true
+},
+"obligation": {
+"count": 3602,
+"exact": true
+},
+"obligatoire": {
+"count": 1737,
+"exact": true
+},
+"obliger": {
+"count": 31597,
+"exact": true
+},
+"observer": {
+"count": 13362,
+"exact": true
+},
+"obtenir": {
+"count": 42376,
+"exact": true
+},
+"obéir": {
+"count": 10341,
+"exact": true
+},
+"occasion": {
+"count": 19715,
+"exact": true
+},
+"occupé": {
+"count": 32133,
+"exact": true
+},
+"octobre": {
+"count": 3883,
+"exact": true
+},
+"odeur": {
+"count": 13649,
+"exact": true
+},
+"officiel": {
+"count": 9551,
+"exact": true
+},
+"offre": {
+"count": 28532,
+"exact": true
+},
+"offrir": {
+"count": 66261,
+"exact": true
+},
+"oignon": {
+"count": 4488,
+"exact": true
+},
+"oiseau": {
+"count": 19189,
+"exact": true
+},
+"ombre": {
+"count": 12602,
+"exact": true
+},
+"on": {
+"count": 2756346,
+"exact": true
+},
+"oncle": {
+"count": 33109,
+"exact": true
+},
+"ongle": {
+"count": 5706,
+"exact": true
+},
+"onze": {
+"count": 2780,
+"exact": true
+},
+"opinion publique": {
+"count": 1475,
+"exact": false
+},
+"opération": {
+"count": 26408,
+"exact": true
+},
+"or": {
+"count": 29653,
+"exact": true
+},
+"orage": {
+"count": 3363,
+"exact": true
+},
+"orange": {
+"count": 7031,
+"exact": true
+},
+"ordinaire": {
+"count": 7694,
+"exact": true
+},
+"ordinateur": {
+"count": 20855,
+"exact": true
+},
+"ordonnance": {
+"count": 3367,
+"exact": true
+},
+"ordonner": {
+"count": 10049,
+"exact": true
+},
+"ordre": {
+"count": 57654,
+"exact": true
+},
+"oreille": {
+"count": 19599,
+"exact": true
+},
+"oreiller": {
+"count": 3790,
+"exact": true
+},
+"organiser": {
+"count": 21071,
+"exact": true
+},
+"original": {
+"count": 9721,
+"exact": true
+},
+"orthographe": {
+"count": 860,
+"exact": true
+},
+"os": {
+"count": 13437,
+"exact": true
+},
+"oser": {
+"count": 16491,
+"exact": true
+},
+"ou": {
+"count": 497358,
+"exact": true
+},
+"oublier": {
+"count": 141669,
+"exact": true
+},
+"ours": {
+"count": 10108,
+"exact": true
+},
+"outil": {
+"count": 6390,
+"exact": true
+},
+"ouvert": {
+"count": 39133,
+"exact": true
+},
+"ouvrier": {
+"count": 5683,
+"exact": true
+},
+"ouvrir": {
+"count": 117802,
+"exact": true
+},
+"où": {
+"count": 643564,
+"exact": true
+},
+"page": {
+"count": 16360,
+"exact": true
+},
+"pain": {
+"count": 13953,
+"exact": true
+},
+"paix": {
+"count": 31914,
+"exact": true
+},
+"panier": {
+"count": 4484,
+"exact": true
+},
+"panne": {
+"count": 6000,
+"exact": true
+},
+"panneau": {
+"count": 5740,
+"exact": true
+},
+"pantalon": {
+"count": 12919,
+"exact": true
+},
+"papier": {
+"count": 30050,
+"exact": true
+},
+"papillon": {
+"count": 4097,
+"exact": true
+},
+"par": {
+"count": 519463,
+"exact": true
+},
+"par exemple": {
+"count": 5413,
+"exact": false
+},
+"paragraphe": {
+"count": 967,
+"exact": true
+},
+"parapluie": {
+"count": 1861,
+"exact": true
+},
+"parasol": {
+"count": 237,
+"exact": true
+},
+"parc": {
+"count": 13492,
+"exact": true
+},
+"parce que": {
+"count": 68430,
+"exact": false
+},
+"pardon": {
+"count": 77144,
+"exact": true
+},
+"pardonner": {
+"count": 23994,
+"exact": true
+},
+"pareil": {
+"count": 38689,
+"exact": true
+},
+"parent": {
+"count": 64236,
+"exact": true
+},
+"paresseux": {
+"count": 1953,
+"exact": true
+},
+"parfait": {
+"count": 69896,
+"exact": true
+},
+"parfois": {
+"count": 50714,
+"exact": true
+},
+"parking": {
+"count": 7909,
+"exact": true
+},
+"parler": {
+"count": 632485,
+"exact": true
+},
+"parmi": {
+"count": 15764,
+"exact": true
+},
+"partager": {
+"count": 30071,
+"exact": true
+},
+"partenaire": {
+"count": 17613,
+"exact": true
+},
+"parti": {
+"count": 89462,
+"exact": true
+},
+"participer": {
+"count": 12258,
+"exact": true
+},
+"particulier": {
+"count": 12585,
+"exact": true
+},
+"partie": {
+"count": 105324,
+"exact": true
+},
+"partiellement": {
+"count": 512,
+"exact": true
+},
+"partir": {
+"count": 538389,
+"exact": true
+},
+"partout": {
+"count": 40420,
+"exact": true
+},
+"pas": {
+"count": 5833676,
+"exact": true
+},
+"passe-temps": {
+"count": 37875,
+"exact": false
+},
+"passeport": {
+"count": 6258,
+"exact": true
+},
+"passer": {
+"count": 526713,
+"exact": true
+},
+"passionnant": {
+"count": 2248,
+"exact": true
+},
+"passé": {
+"count": 195973,
+"exact": true
+},
+"patience": {
+"count": 6374,
+"exact": true
+},
+"patient": {
+"count": 34241,
+"exact": true
+},
+"patron": {
+"count": 39233,
+"exact": true
+},
+"patte": {
+"count": 8207,
+"exact": true
+},
+"pauvre": {
+"count": 47498,
+"exact": true
+},
+"pauvreté": {
+"count": 1717,
+"exact": true
+},
+"payer": {
+"count": 122513,
+"exact": true
+},
+"pays": {
+"count": 55567,
+"exact": true
+},
+"peau": {
+"count": 22555,
+"exact": true
+},
+"peindre": {
+"count": 11266,
+"exact": true
+},
+"peine": {
+"count": 54298,
+"exact": true
+},
+"peintre": {
+"count": 2806,
+"exact": true
+},
+"pendant": {
+"count": 121060,
+"exact": true
+},
+"penser": {
+"count": 624504,
+"exact": true
+},
+"pensée": {
+"count": 15227,
+"exact": true
+},
+"perdre": {
+"count": 190747,
+"exact": true
+},
+"permanent": {
+"count": 3576,
+"exact": true
+},
+"permettre": {
+"count": 52281,
+"exact": true
+},
+"permis": {
+"count": 15949,
+"exact": true
+},
+"personnalité": {
+"count": 5903,
+"exact": true
+},
+"personne": {
+"count": 314109,
+"exact": true
+},
+"perte": {
+"count": 14597,
+"exact": true
+},
+"petit": {
+"count": 352204,
+"exact": true
+},
+"petit pois": {
+"count": 467,
+"exact": false
+},
+"petit-déjeuner": {
+"count": 7120,
+"exact": false
+},
+"peu": {
+"count": 354756,
+"exact": true
+},
+"peuple": {
+"count": 22831,
+"exact": true
+},
+"peur": {
+"count": 141683,
+"exact": true
+},
+"peut-être": {
+"count": 98299,
+"exact": false
+},
+"pharmacie": {
+"count": 2973,
+"exact": true
+},
+"pharmacien": {
+"count": 819,
+"exact": true
+},
+"philosophie": {
+"count": 2365,
+"exact": true
+},
+"photo": {
+"count": 74383,
+"exact": true
+},
+"phrase": {
+"count": 6550,
+"exact": true
+},
+"physique": {
+"count": 10864,
+"exact": true
+},
+"pied": {
+"count": 56684,
+"exact": true
+},
+"pierre": {
+"count": 22682,
+"exact": true
+},
+"pigeon": {
+"count": 3797,
+"exact": true
+},
+"pilote": {
+"count": 13265,
+"exact": true
+},
+"piratage": {
+"count": 862,
+"exact": true
+},
+"piscine": {
+"count": 8963,
+"exact": true
+},
+"pizza": {
+"count": 10125,
+"exact": true
+},
+"place": {
+"count": 92075,
+"exact": true
+},
+"placer": {
+"count": 107423,
+"exact": true
+},
+"plafond": {
+"count": 3673,
+"exact": true
+},
+"plage": {
+"count": 13391,
+"exact": true
+},
+"plaire": {
+"count": 1374281,
+"exact": true
+},
+"plaisir": {
+"count": 50860,
+"exact": true
+},
+"plan": {
+"count": 65383,
+"exact": true
+},
+"planifier": {
+"count": 5367,
+"exact": true
+},
+"planète": {
+"count": 20660,
+"exact": true
+},
+"plastique": {
+"count": 5457,
+"exact": true
+},
+"plat": {
+"count": 14443,
+"exact": true
+},
+"plat du jour": {
+"count": 3610,
+"exact": false
+},
+"plein": {
+"count": 87051,
+"exact": true
+},
+"pleurer": {
+"count": 40540,
+"exact": true
+},
+"pleuvoir": {
+"count": 12638,
+"exact": true
+},
+"plier": {
+"count": 4651,
+"exact": true
+},
+"plombier": {
+"count": 1817,
+"exact": true
+},
+"pluie": {
+"count": 10755,
+"exact": true
+},
+"plume": {
+"count": 4380,
+"exact": true
+},
+"pluriel": {
+"count": 372,
+"exact": true
+},
+"plus": {
+"count": 1214520,
+"exact": true
+},
+"plusieurs": {
+"count": 29005,
+"exact": true
+},
+"poche": {
+"count": 16515,
+"exact": true
+},
+"poids": {
+"count": 12057,
+"exact": true
+},
+"poil": {
+"count": 9577,
+"exact": true
+},
+"point": {
+"count": 94848,
+"exact": true
+},
+"poire": {
+"count": 1428,
+"exact": true
+},
+"poisson": {
+"count": 20455,
+"exact": true
+},
+"poisson rouge": {
+"count": 5113,
+"exact": false
+},
+"poitrine": {
+"count": 8387,
+"exact": true
+},
+"poivre": {
+"count": 1401,
+"exact": true
+},
+"poivron": {
+"count": 498,
+"exact": true
+},
+"poli": {
+"count": 4339,
+"exact": true
+},
+"police": {
+"count": 95703,
+"exact": true
+},
+"policier": {
+"count": 17529,
+"exact": true
+},
+"politesse": {
+"count": 1455,
+"exact": true
+},
+"politique": {
+"count": 20050,
+"exact": true
+},
+"politique publique": {
+"count": 1475,
+"exact": false
+},
+"pollution": {
+"count": 792,
+"exact": true
+},
+"pomme": {
+"count": 10106,
+"exact": true
+},
+"pomme de terre": {
+"count": 2526,
+"exact": false
+},
+"pompier": {
+"count": 5804,
+"exact": true
+},
+"ponctualité": {
+"count": 348,
+"exact": true
+},
+"pont": {
+"count": 16301,
+"exact": true
+},
+"population": {
+"count": 4614,
+"exact": true
+},
+"porc": {
+"count": 8778,
+"exact": true
+},
+"port": {
+"count": 7297,
+"exact": true
+},
+"portable": {
+"count": 19281,
+"exact": true
+},
+"porte": {
+"count": 129857,
+"exact": true
+},
+"portefeuille": {
+"count": 6265,
+"exact": true
+},
+"porter": {
+"count": 206273,
+"exact": true
+},
+"portion": {
+"count": 992,
+"exact": true
+},
+"poser": {
+"count": 72291,
+"exact": true
+},
+"possible": {
+"count": 72979,
+"exact": true
+},
+"poste": {
+"count": 28700,
+"exact": true
+},
+"poubelle": {
+"count": 8222,
+"exact": true
+},
+"poule": {
+"count": 8206,
+"exact": true
+},
+"poulet": {
+"count": 14166,
+"exact": true
+},
+"poupée": {
+"count": 9799,
+"exact": true
+},
+"pour": {
+"count": 2475533,
+"exact": true
+},
+"pourboire": {
+"count": 3329,
+"exact": true
+},
+"pourcent": {
+"count": 227,
+"exact": true
+},
+"pourcentage": {
+"count": 1421,
+"exact": true
+},
+"pourquoi": {
+"count": 657070,
+"exact": true
+},
+"pourtant": {
+"count": 24861,
+"exact": true
+},
+"pousser": {
+"count": 36782,
+"exact": true
+},
+"poussière": {
+"count": 6640,
+"exact": true
+},
+"pouvoir": {
+"count": 1995732,
+"exact": true
+},
+"poêle": {
+"count": 1280,
+"exact": true
+},
+"premier": {
+"count": 176497,
+"exact": true
+},
+"prendre": {
+"count": 714750,
+"exact": true
+},
+"prendre son temps": {
+"count": 42591,
+"exact": false
+},
+"prendre une décision": {
+"count": 6009,
+"exact": false
+},
+"presque": {
+"count": 59321,
+"exact": true
+},
+"pression": {
+"count": 17932,
+"exact": true
+},
+"preuve": {
+"count": 46925,
+"exact": true
+},
+"principal": {
+"count": 16949,
+"exact": true
+},
+"printemps": {
+"count": 6206,
+"exact": true
+},
+"prioritaire": {
+"count": 1167,
+"exact": true
+},
+"priorité": {
+"count": 5979,
+"exact": true
+},
+"prise": {
+"count": 27167,
+"exact": true
+},
+"prison": {
+"count": 54052,
+"exact": true
+},
+"privé": {
+"count": 26580,
+"exact": true
+},
+"prix": {
+"count": 35016,
+"exact": true
+},
+"probablement": {
+"count": 34122,
+"exact": true
+},
+"problème": {
+"count": 184943,
+"exact": true
+},
+"prochain": {
+"count": 68608,
+"exact": true
+},
+"proche": {
+"count": 29915,
+"exact": true
+},
+"procès": {
+"count": 19903,
+"exact": true
+},
+"produire": {
+"count": 29707,
+"exact": true
+},
+"produit": {
+"count": 20666,
+"exact": true
+},
+"professeur": {
+"count": 29151,
+"exact": true
+},
+"professionnel": {
+"count": 13990,
+"exact": true
+},
+"profond": {
+"count": 13074,
+"exact": true
+},
+"profondeur": {
+"count": 3546,
+"exact": true
+},
+"progresser": {
+"count": 3336,
+"exact": true
+},
+"progressif": {
+"count": 425,
+"exact": true
+},
+"progrès": {
+"count": 5765,
+"exact": true
+},
+"projet": {
+"count": 25966,
+"exact": true
+},
+"promesse": {
+"count": 11737,
+"exact": true
+},
+"promettre": {
+"count": 66829,
+"exact": true
+},
+"promotion": {
+"count": 5584,
+"exact": true
+},
+"pronom": {
+"count": 121,
+"exact": true
+},
+"prononcer": {
+"count": 7182,
+"exact": true
+},
+"prononciation": {
+"count": 236,
+"exact": true
+},
+"proposer": {
+"count": 22339,
+"exact": true
+},
+"propre": {
+"count": 64552,
+"exact": true
+},
+"propriétaire": {
+"count": 12808,
+"exact": true
+},
+"protéger": {
+"count": 57587,
+"exact": true
+},
+"prouver": {
+"count": 32843,
+"exact": true
+},
+"précis": {
+"count": 10552,
+"exact": true
+},
+"précédent": {
+"count": 5511,
+"exact": true
+},
+"préférer": {
+"count": 64963,
+"exact": true
+},
+"prénom": {
+"count": 8428,
+"exact": true
+},
+"préparer": {
+"count": 52429,
+"exact": true
+},
+"présent": {
+"count": 54908,
+"exact": true
+},
+"présenter": {
+"count": 55259,
+"exact": true
+},
+"président": {
+"count": 43998,
+"exact": true
+},
+"prévenir": {
+"count": 34114,
+"exact": true
+},
+"prévision météo": {
+"count": 255,
+"exact": false
+},
+"prêt": {
+"count": 132972,
+"exact": true
+},
+"prêter": {
+"count": 45381,
+"exact": true
+},
+"psychologie": {
+"count": 1860,
+"exact": true
+},
+"public": {
+"count": 31929,
+"exact": true
+},
+"publicité": {
+"count": 4761,
+"exact": true
+},
+"puis": {
+"count": 115038,
+"exact": true
+},
+"puisque": {
+"count": 15343,
+"exact": true
+},
+"puissant": {
+"count": 16908,
+"exact": true
+},
+"puits": {
+"count": 3883,
+"exact": true
+},
+"pull": {
+"count": 3594,
+"exact": true
+},
+"puzzle": {
+"count": 2649,
+"exact": true
+},
+"pâtes": {
+"count": 1987,
+"exact": true
+},
+"père": {
+"count": 261503,
+"exact": true
+},
+"pêche": {
+"count": 7755,
+"exact": true
+},
+"pêcheur": {
+"count": 2533,
+"exact": true
+},
+"quai": {
+"count": 4048,
+"exact": true
+},
+"qualité": {
+"count": 9420,
+"exact": true
+},
+"quand": {
+"count": 598113,
+"exact": true
+},
+"quand même": {
+"count": 102811,
+"exact": false
+},
+"quarante": {
+"count": 1699,
+"exact": true
+},
+"quart": {
+"count": 5163,
+"exact": true
+},
+"quartier": {
+"count": 22364,
+"exact": true
+},
+"quatorze": {
+"count": 1250,
+"exact": true
+},
+"quatre": {
+"count": 51716,
+"exact": true
+},
+"que": {
+"count": 5083052,
+"exact": true
+},
+"quel": {
+"count": 193928,
+"exact": true
+},
+"quelqu'un": {
+"count": 161,
+"exact": false
+},
+"quelque": {
+"count": 353553,
+"exact": true
+},
+"quelque chose": {
+"count": 88388,
+"exact": false
+},
+"question": {
+"count": 140601,
+"exact": true
+},
+"queue": {
+"count": 11507,
+"exact": true
+},
+"qui": {
+"count": 1665879,
+"exact": true
+},
+"quinze": {
+"count": 4227,
+"exact": true
+},
+"quitter": {
+"count": 84530,
+"exact": true
+},
+"quotidien": {
+"count": 3347,
+"exact": true
+},
+"racine": {
+"count": 3895,
+"exact": true
+},
+"raconter": {
+"count": 54086,
+"exact": true
+},
+"radio": {
+"count": 22298,
+"exact": true
+},
+"raide": {
+"count": 2649,
+"exact": true
+},
+"raisin": {
+"count": 2750,
+"exact": true
+},
+"raison": {
+"count": 168424,
+"exact": true
+},
+"raisonnable": {
+"count": 6893,
+"exact": true
+},
+"ramasser": {
+"count": 10965,
+"exact": true
+},
+"ramener": {
+"count": 54160,
+"exact": true
+},
+"randonnée": {
+"count": 1098,
+"exact": true
+},
+"ranger": {
+"count": 16084,
+"exact": true
+},
+"rapide": {
+"count": 20763,
+"exact": true
+},
+"rappeler": {
+"count": 79395,
+"exact": true
+},
+"rapport": {
+"count": 47790,
+"exact": true
+},
+"rare": {
+"count": 11143,
+"exact": true
+},
+"rarement": {
+"count": 4176,
+"exact": true
+},
+"rassurant": {
+"count": 1299,
+"exact": true
+},
+"rat": {
+"count": 17187,
+"exact": true
+},
+"rayon": {
+"count": 10013,
+"exact": true
+},
+"recette": {
+"count": 4593,
+"exact": true
+},
+"recevoir": {
+"count": 73695,
+"exact": true
+},
+"recherche": {
+"count": 40989,
+"exact": true
+},
+"recommencer": {
+"count": 22421,
+"exact": true
+},
+"rectangle": {
+"count": 159,
+"exact": true
+},
+"reculer": {
+"count": 19906,
+"exact": true
+},
+"refuser": {
+"count": 44340,
+"exact": true
+},
+"regarder": {
+"count": 312118,
+"exact": true
+},
+"rejoindre": {
+"count": 31922,
+"exact": true
+},
+"relation": {
+"count": 35819,
+"exact": true
+},
+"religion": {
+"count": 5596,
+"exact": true
+},
+"remarquable": {
+"count": 4244,
+"exact": true
+},
+"remarque": {
+"count": 6322,
+"exact": true
+},
+"remarquer": {
+"count": 30370,
+"exact": true
+},
+"remboursement": {
+"count": 998,
+"exact": true
+},
+"remercier": {
+"count": 36749,
+"exact": true
+},
+"remplacer": {
+"count": 18258,
+"exact": true
+},
+"remplir": {
+"count": 24841,
+"exact": true
+},
+"remuer": {
+"count": 4074,
+"exact": true
+},
+"renard": {
+"count": 2947,
+"exact": true
+},
+"rencontrer": {
+"count": 110922,
+"exact": true
+},
+"rendez-vous": {
+"count": 1394,
+"exact": false
+},
+"rendre": {
+"count": 145223,
+"exact": true
+},
+"rentrer": {
+"count": 152954,
+"exact": true
+},
+"repas": {
+"count": 16406,
+"exact": true
+},
+"reportage": {
+"count": 2172,
+"exact": true
+},
+"reporter": {
+"count": 5287,
+"exact": true
+},
+"repos": {
+"count": 9754,
+"exact": true
+},
+"reproche": {
+"count": 2801,
+"exact": true
+},
+"représenter": {
+"count": 19947,
+"exact": true
+},
+"requin": {
+"count": 5930,
+"exact": true
+},
+"respect": {
+"count": 18705,
+"exact": true
+},
+"respirer": {
+"count": 25136,
+"exact": true
+},
+"responsabilité": {
+"count": 13800,
+"exact": true
+},
+"ressource": {
+"count": 5076,
+"exact": true
+},
+"restaurant": {
+"count": 17277,
+"exact": true
+},
+"reste": {
+"count": 166840,
+"exact": true
+},
+"rester": {
+"count": 366719,
+"exact": true
+},
+"retard": {
+"count": 39856,
+"exact": true
+},
+"retardataire": {
+"count": 230,
+"exact": true
+},
+"retour": {
+"count": 53813,
+"exact": true
+},
+"retourner": {
+"count": 83164,
+"exact": true
+},
+"retraite": {
+"count": 11969,
+"exact": true
+},
+"retrouver": {
+"count": 90418,
+"exact": true
+},
+"revenir": {
+"count": 190763,
+"exact": true
+},
+"revenu": {
+"count": 33889,
+"exact": true
+},
+"revue": {
+"count": 4389,
+"exact": true
+},
+"reçu": {
+"count": 40778,
+"exact": true
+},
+"rhume": {
+"count": 2391,
+"exact": true
+},
+"riche": {
+"count": 25148,
+"exact": true
+},
+"richesse": {
+"count": 2874,
+"exact": true
+},
+"rideau": {
+"count": 5073,
+"exact": true
+},
+"rien": {
+"count": 638070,
+"exact": true
+},
+"rire": {
+"count": 49848,
+"exact": true
+},
+"risque": {
+"count": 40041,
+"exact": true
+},
+"rivière": {
+"count": 10556,
+"exact": true
+},
+"riz": {
+"count": 4741,
+"exact": true
+},
+"robe": {
+"count": 24269,
+"exact": true
+},
+"robot": {
+"count": 7730,
+"exact": true
+},
+"roman": {
+"count": 8775,
+"exact": true
+},
+"ronfler": {
+"count": 1465,
+"exact": true
+},
+"roue": {
+"count": 6567,
+"exact": true
+},
+"rouge": {
+"count": 36689,
+"exact": true
+},
+"rouler": {
+"count": 21193,
+"exact": true
+},
+"route": {
+"count": 51675,
+"exact": true
+},
+"routine": {
+"count": 4055,
+"exact": true
+},
+"rude": {
+"count": 2606,
+"exact": true
+},
+"rue": {
+"count": 43524,
+"exact": true
+},
+"rugueux": {
+"count": 248,
+"exact": true
+},
+"ruine": {
+"count": 4375,
+"exact": true
+},
+"rumeur": {
+"count": 10022,
+"exact": true
+},
+"règle": {
+"count": 33542,
+"exact": true
+},
+"règlement": {
+"count": 4735,
+"exact": true
+},
+"récent": {
+"count": 5783,
+"exact": true
+},
+"réception": {
+"count": 5798,
+"exact": true
+},
+"récolte": {
+"count": 3164,
+"exact": true
+},
+"rédaction": {
+"count": 1029,
+"exact": true
+},
+"réduction": {
+"count": 2248,
+"exact": true
+},
+"réfléchir": {
+"count": 45234,
+"exact": true
+},
+"réforme": {
+"count": 1142,
+"exact": true
+},
+"régime": {
+"count": 5335,
+"exact": true
+},
+"région": {
+"count": 8036,
+"exact": true
+},
+"régulièrement": {
+"count": 2244,
+"exact": true
+},
+"réparer": {
+"count": 21278,
+"exact": true
+},
+"répondre": {
+"count": 72168,
+"exact": true
+},
+"réponse": {
+"count": 37823,
+"exact": true
+},
+"répéter": {
+"count": 26939,
+"exact": true
+},
+"réseau": {
+"count": 9857,
+"exact": true
+},
+"réseau social": {
+"count": 2464,
+"exact": false
+},
+"réservation": {
+"count": 2438,
+"exact": true
+},
+"résultat": {
+"count": 21714,
+"exact": true
+},
+"résumé": {
+"count": 1626,
+"exact": true
+},
+"réunion": {
+"count": 26203,
+"exact": true
+},
+"réunir": {
+"count": 12631,
+"exact": true
+},
+"réussir": {
+"count": 49084,
+"exact": true
+},
+"réveil": {
+"count": 4874,
+"exact": true
+},
+"réviser": {
+"count": 2848,
+"exact": true
+},
+"révéler": {
+"count": 12607,
+"exact": true
+},
+"rêve": {
+"count": 56906,
+"exact": true
+},
+"rêver": {
+"count": 76117,
+"exact": true
+},
+"rêver de": {
+"count": 19029,
+"exact": false
+},
+"s'amuser": {
+"count": 11742,
+"exact": false
+},
+"s'asseoir": {
+"count": 13869,
+"exact": false
+},
+"s'endormir": {
+"count": 3646,
+"exact": false
+},
+"s'engager": {
+"count": 6578,
+"exact": false
+},
+"s'ennuyer": {
+"count": 4249,
+"exact": false
+},
+"s'entendre": {
+"count": 59988,
+"exact": false
+},
+"s'entraîner": {
+"count": 4622,
+"exact": false
+},
+"s'excuser": {
+"count": 16568,
+"exact": false
+},
+"s'habiller": {
+"count": 4452,
+"exact": false
+},
+"s'habituer": {
+"count": 2790,
+"exact": false
+},
+"s'il vous plaît": {
+"count": 32790,
+"exact": false
+},
+"s'inquiéter": {
+"count": 20650,
+"exact": false
+},
+"s'installer": {
+"count": 4694,
+"exact": false
+},
+"s'occuper": {
+"count": 31241,
+"exact": false
+},
+"s'étirer": {
+"count": 298,
+"exact": false
+},
+"sable": {
+"count": 6815,
+"exact": true
+},
+"sac": {
+"count": 42061,
+"exact": true
+},
+"sac à dos": {
+"count": 7986,
+"exact": false
+},
+"sage": {
+"count": 10752,
+"exact": true
+},
+"saigner": {
+"count": 10222,
+"exact": true
+},
+"saison": {
+"count": 13312,
+"exact": true
+},
+"salade": {
+"count": 6551,
+"exact": true
+},
+"salaire": {
+"count": 8302,
+"exact": true
+},
+"sale": {
+"count": 38258,
+"exact": true
+},
+"salle de bains": {
+"count": 1436,
+"exact": false
+},
+"salon": {
+"count": 11535,
+"exact": true
+},
+"saluer": {
+"count": 8690,
+"exact": true
+},
+"salut": {
+"count": 160990,
+"exact": true
+},
+"salé": {
+"count": 2113,
+"exact": true
+},
+"samedi": {
+"count": 12548,
+"exact": true
+},
+"sandwich": {
+"count": 10060,
+"exact": true
+},
+"sang": {
+"count": 104071,
+"exact": true
+},
+"sanglier": {
+"count": 1088,
+"exact": true
+},
+"sans": {
+"count": 281163,
+"exact": true
+},
+"santé": {
+"count": 24806,
+"exact": true
+},
+"satellite": {
+"count": 5567,
+"exact": true
+},
+"sauce": {
+"count": 6709,
+"exact": true
+},
+"saucisse": {
+"count": 4192,
+"exact": true
+},
+"saumon": {
+"count": 1789,
+"exact": true
+},
+"sauter": {
+"count": 37421,
+"exact": true
+},
+"sauvegarde": {
+"count": 933,
+"exact": true
+},
+"savoir": {
+"count": 1560701,
+"exact": true
+},
+"savon": {
+"count": 20805,
+"exact": true
+},
+"scandale": {
+"count": 4855,
+"exact": true
+},
+"schéma": {
+"count": 2047,
+"exact": true
+},
+"scie": {
+"count": 1762,
+"exact": true
+},
+"science": {
+"count": 11035,
+"exact": true
+},
+"scène": {
+"count": 36209,
+"exact": true
+},
+"se": {
+"count": 867737,
+"exact": true
+},
+"se coiffer": {
+"count": 640,
+"exact": false
+},
+"se coucher": {
+"count": 15781,
+"exact": false
+},
+"se demander": {
+"count": 77008,
+"exact": false
+},
+"se disputer": {
+"count": 4865,
+"exact": false
+},
+"se douter": {
+"count": 14912,
+"exact": false
+},
+"se débrouiller": {
+"count": 3116,
+"exact": false
+},
+"se dépêcher": {
+"count": 2619,
+"exact": false
+},
+"se fâcher": {
+"count": 3348,
+"exact": false
+},
+"se laver": {
+"count": 4260,
+"exact": false
+},
+"se lever": {
+"count": 9891,
+"exact": false
+},
+"se maquiller": {
+"count": 603,
+"exact": false
+},
+"se marier": {
+"count": 23538,
+"exact": false
+},
+"se mettre à": {
+"count": 77254,
+"exact": false
+},
+"se moquer": {
+"count": 4691,
+"exact": false
+},
+"se méfier": {
+"count": 1070,
+"exact": false
+},
+"se passer": {
+"count": 131678,
+"exact": false
+},
+"se plaindre": {
+"count": 5923,
+"exact": false
+},
+"se rappeler": {
+"count": 19848,
+"exact": false
+},
+"se raser": {
+"count": 1761,
+"exact": false
+},
+"se rendre": {
+"count": 36305,
+"exact": false
+},
+"se rendre compte": {
+"count": 11971,
+"exact": false
+},
+"se reposer": {
+"count": 5542,
+"exact": false
+},
+"se réconcilier": {
+"count": 519,
+"exact": false
+},
+"se réveiller": {
+"count": 9747,
+"exact": false
+},
+"se servir de": {
+"count": 19167,
+"exact": false
+},
+"se souvenir": {
+"count": 28297,
+"exact": false
+},
+"se taire": {
+"count": 11377,
+"exact": false
+},
+"se tromper": {
+"count": 10210,
+"exact": false
+},
+"seau": {
+"count": 2584,
+"exact": true
+},
+"sec": {
+"count": 8747,
+"exact": true
+},
+"secondaire": {
+"count": 4323,
+"exact": true
+},
+"seconde": {
+"count": 66328,
+"exact": true
+},
+"secret": {
+"count": 59650,
+"exact": true
+},
+"secrétaire": {
+"count": 9750,
+"exact": true
+},
+"seize": {
+"count": 1466,
+"exact": true
+},
+"sel": {
+"count": 4750,
+"exact": true
+},
+"selon": {
+"count": 27696,
+"exact": true
+},
+"semaine": {
+"count": 106512,
+"exact": true
+},
+"semblable": {
+"count": 3304,
+"exact": true
+},
+"sens": {
+"count": 112925,
+"exact": true
+},
+"sentiment": {
+"count": 27340,
+"exact": true
+},
+"sentir": {
+"count": 207843,
+"exact": true
+},
+"sept": {
+"count": 21493,
+"exact": true
+},
+"septembre": {
+"count": 4916,
+"exact": true
+},
+"serpent": {
+"count": 9256,
+"exact": true
+},
+"serrure": {
+"count": 3315,
+"exact": true
+},
+"serveur": {
+"count": 10476,
+"exact": true
+},
+"service": {
+"count": 59301,
+"exact": true
+},
+"serviette": {
+"count": 7527,
+"exact": true
+},
+"servir": {
+"count": 76669,
+"exact": true
+},
+"seul": {
+"count": 300275,
+"exact": true
+},
+"short": {
+"count": 1965,
+"exact": true
+},
+"si": {
+"count": 1409401,
+"exact": true
+},
+"sien": {
+"count": 4317,
+"exact": true
+},
+"sieste": {
+"count": 3824,
+"exact": true
+},
+"signature": {
+"count": 6901,
+"exact": true
+},
+"signe": {
+"count": 30724,
+"exact": true
+},
+"signer": {
+"count": 59435,
+"exact": true
+},
+"signifier": {
+"count": 28916,
+"exact": true
+},
+"silence": {
+"count": 22671,
+"exact": true
+},
+"silencieux": {
+"count": 5328,
+"exact": true
+},
+"simple": {
+"count": 45697,
+"exact": true
+},
+"singe": {
+"count": 10137,
+"exact": true
+},
+"singulier": {
+"count": 769,
+"exact": true
+},
+"sinon": {
+"count": 38576,
+"exact": true
+},
+"site": {
+"count": 12177,
+"exact": true
+},
+"situation": {
+"count": 35296,
+"exact": true
+},
+"six": {
+"count": 41391,
+"exact": true
+},
+"siècle": {
+"count": 12952,
+"exact": true
+},
+"sociologie": {
+"count": 260,
+"exact": true
+},
+"société": {
+"count": 23788,
+"exact": true
+},
+"soif": {
+"count": 6874,
+"exact": true
+},
+"soigner": {
+"count": 13633,
+"exact": true
+},
+"soir": {
+"count": 177936,
+"exact": true
+},
+"soixante": {
+"count": 898,
+"exact": true
+},
+"sol": {
+"count": 19688,
+"exact": true
+},
+"soldat": {
+"count": 29346,
+"exact": true
+},
+"solde": {
+"count": 2088,
+"exact": true
+},
+"soleil": {
+"count": 28213,
+"exact": true
+},
+"solidarité": {
+"count": 832,
+"exact": true
+},
+"solide": {
+"count": 7598,
+"exact": true
+},
+"solution": {
+"count": 19199,
+"exact": true
+},
+"sombre": {
+"count": 11014,
+"exact": true
+},
+"somme": {
+"count": 135741,
+"exact": true
+},
+"sommeil": {
+"count": 9829,
+"exact": true
+},
+"sommet": {
+"count": 6485,
+"exact": true
+},
+"son": {
+"count": 585229,
+"exact": true
+},
+"sondage": {
+"count": 2007,
+"exact": true
+},
+"sorte": {
+"count": 51937,
+"exact": true
+},
+"sortie": {
+"count": 30115,
+"exact": true
+},
+"sortir": {
+"count": 366422,
+"exact": true
+},
+"soudain": {
+"count": 8638,
+"exact": true
+},
+"soudainement": {
+"count": 3663,
+"exact": true
+},
+"souffrir": {
+"count": 28517,
+"exact": true
+},
+"souhaiter": {
+"count": 27697,
+"exact": true
+},
+"soupe": {
+"count": 8318,
+"exact": true
+},
+"souple": {
+"count": 1238,
+"exact": true
+},
+"source": {
+"count": 15530,
+"exact": true
+},
+"sourire": {
+"count": 33409,
+"exact": true
+},
+"souris": {
+"count": 10206,
+"exact": true
+},
+"soutenir": {
+"count": 16251,
+"exact": true
+},
+"soutien": {
+"count": 10967,
+"exact": true
+},
+"souvenir": {
+"count": 113191,
+"exact": true
+},
+"souvent": {
+"count": 37426,
+"exact": true
+},
+"spectacle": {
+"count": 18978,
+"exact": true
+},
+"sport": {
+"count": 11980,
+"exact": true
+},
+"sportif": {
+"count": 3836,
+"exact": true
+},
+"stable": {
+"count": 5016,
+"exact": true
+},
+"stade": {
+"count": 6269,
+"exact": true
+},
+"stage": {
+"count": 2352,
+"exact": true
+},
+"stagiaire": {
+"count": 1941,
+"exact": true
+},
+"statistique": {
+"count": 1905,
+"exact": true
+},
+"statue": {
+"count": 4976,
+"exact": true
+},
+"steak": {
+"count": 4336,
+"exact": true
+},
+"stock": {
+"count": 2999,
+"exact": true
+},
+"stress": {
+"count": 5309,
+"exact": true
+},
+"structure": {
+"count": 3853,
+"exact": true
+},
+"style": {
+"count": 11453,
+"exact": true
+},
+"stylo": {
+"count": 5463,
+"exact": true
+},
+"succès": {
+"count": 12779,
+"exact": true
+},
+"sucre": {
+"count": 8927,
+"exact": true
+},
+"sucré": {
+"count": 1884,
+"exact": true
+},
+"suffire": {
+"count": 61763,
+"exact": true
+},
+"suffisant": {
+"count": 7559,
+"exact": true
+},
+"suite": {
+"count": 77136,
+"exact": true
+},
+"suivant": {
+"count": 20419,
+"exact": true
+},
+"suivre": {
+"count": 1394214,
+"exact": true
+},
+"superficiel": {
+"count": 2028,
+"exact": true
+},
+"supprimer": {
+"count": 4880,
+"exact": true
+},
+"sur": {
+"count": 939169,
+"exact": true
+},
+"surface": {
+"count": 8000,
+"exact": true
+},
+"surprenant": {
+"count": 3548,
+"exact": true
+},
+"surprendre": {
+"count": 56121,
+"exact": true
+},
+"surpris": {
+"count": 45986,
+"exact": true
+},
+"surprise": {
+"count": 33368,
+"exact": true
+},
+"surtout": {
+"count": 39488,
+"exact": true
+},
+"surveiller": {
+"count": 29714,
+"exact": true
+},
+"symbole": {
+"count": 5573,
+"exact": true
+},
+"syndicat": {
+"count": 3796,
+"exact": true
+},
+"système": {
+"count": 35003,
+"exact": true
+},
+"sécher": {
+"count": 8009,
+"exact": true
+},
+"sécheresse": {
+"count": 707,
+"exact": true
+},
+"sécurisé": {
+"count": 2412,
+"exact": true
+},
+"sécurité": {
+"count": 60001,
+"exact": true
+},
+"sécurité sociale": {
+"count": 1191,
+"exact": false
+},
+"séjour": {
+"count": 4473,
+"exact": true
+},
+"séparer": {
+"count": 22185,
+"exact": true
+},
+"série": {
+"count": 17658,
+"exact": true
+},
+"sérieux": {
+"count": 53668,
+"exact": true
+},
+"sûr": {
+"count": 324492,
+"exact": true
+},
+"sœur": {
+"count": 32449,
+"exact": true
+},
+"table": {
+"count": 33074,
+"exact": true
+},
+"tableau": {
+"count": 11945,
+"exact": true
+},
+"taille": {
+"count": 16937,
+"exact": true
+},
+"tampon": {
+"count": 1881,
+"exact": true
+},
+"tandis que": {
+"count": 1255,
+"exact": false
+},
+"tant mieux": {
+"count": 28479,
+"exact": false
+},
+"tant pis": {
+"count": 1973,
+"exact": false
+},
+"tante": {
+"count": 19562,
+"exact": true
+},
+"taper": {
+"count": 20190,
+"exact": true
+},
+"tapis": {
+"count": 7351,
+"exact": true
+},
+"tard": {
+"count": 115148,
+"exact": true
+},
+"tartine": {
+"count": 673,
+"exact": true
+},
+"tasse": {
+"count": 7678,
+"exact": true
+},
+"taureau": {
+"count": 2984,
+"exact": true
+},
+"taux": {
+"count": 5929,
+"exact": true
+},
+"taxe": {
+"count": 2281,
+"exact": true
+},
+"taxi": {
+"count": 16541,
+"exact": true
+},
+"te": {
+"count": 1127735,
+"exact": true
+},
+"technologie": {
+"count": 8233,
+"exact": true
+},
+"tee-shirt": {
+"count": 51,
+"exact": false
+},
+"temporaire": {
+"count": 3338,
+"exact": true
+},
+"temps": {
+"count": 354330,
+"exact": true
+},
+"temps verbal": {
+"count": 184,
+"exact": false
+},
+"température": {
+"count": 6206,
+"exact": true
+},
+"tempête": {
+"count": 8175,
+"exact": true
+},
+"tenir": {
+"count": 207280,
+"exact": true
+},
+"tenir compte de": {
+"count": 6922,
+"exact": false
+},
+"tente": {
+"count": 11528,
+"exact": true
+},
+"terrasse": {
+"count": 1817,
+"exact": true
+},
+"terre": {
+"count": 80334,
+"exact": true
+},
+"terrible": {
+"count": 23120,
+"exact": true
+},
+"tester": {
+"count": 10514,
+"exact": true
+},
+"texte": {
+"count": 4964,
+"exact": true
+},
+"thermomètre": {
+"count": 506,
+"exact": true
+},
+"thon": {
+"count": 1936,
+"exact": true
+},
+"thé": {
+"count": 20101,
+"exact": true
+},
+"théorie": {
+"count": 13079,
+"exact": true
+},
+"théâtre": {
+"count": 9896,
+"exact": true
+},
+"ticket de caisse": {
+"count": 1794,
+"exact": false
+},
+"tien": {
+"count": 8401,
+"exact": true
+},
+"tiers": {
+"count": 2615,
+"exact": true
+},
+"tigre": {
+"count": 5035,
+"exact": true
+},
+"timbre": {
+"count": 1797,
+"exact": true
+},
+"timide": {
+"count": 4998,
+"exact": true
+},
+"tirer": {
+"count": 111776,
+"exact": true
+},
+"tiroir": {
+"count": 4282,
+"exact": true
+},
+"tissu": {
+"count": 6142,
+"exact": true
+},
+"titre": {
+"count": 12442,
+"exact": true
+},
+"tiède": {
+"count": 662,
+"exact": true
+},
+"toilettes": {
+"count": 19610,
+"exact": true
+},
+"toit": {
+"count": 13724,
+"exact": true
+},
+"tomate": {
+"count": 3318,
+"exact": true
+},
+"tomber": {
+"count": 133273,
+"exact": true
+},
+"tortue": {
+"count": 3453,
+"exact": true
+},
+"total": {
+"count": 10010,
+"exact": true
+},
+"totalement": {
+"count": 15039,
+"exact": true
+},
+"toucher": {
+"count": 83122,
+"exact": true
+},
+"toujours": {
+"count": 345760,
+"exact": true
+},
+"tour": {
+"count": 54545,
+"exact": true
+},
+"tourner": {
+"count": 65142,
+"exact": true
+},
+"tournoi": {
+"count": 3397,
+"exact": true
+},
+"tousser": {
+"count": 2266,
+"exact": true
+},
+"tout": {
+"count": 1243107,
+"exact": true
+},
+"tout de suite": {
+"count": 19136,
+"exact": false
+},
+"tout le monde": {
+"count": 69251,
+"exact": false
+},
+"tout à fait": {
+"count": 263741,
+"exact": false
+},
+"tradition": {
+"count": 6463,
+"exact": true
+},
+"traducteur": {
+"count": 910,
+"exact": true
+},
+"traduction": {
+"count": 9916,
+"exact": true
+},
+"traduire": {
+"count": 4985,
+"exact": true
+},
+"train": {
+"count": 84291,
+"exact": true
+},
+"traitement": {
+"count": 12554,
+"exact": true
+},
+"trajet": {
+"count": 3202,
+"exact": true
+},
+"tranche": {
+"count": 2338,
+"exact": true
+},
+"transpirer": {
+"count": 2756,
+"exact": true
+},
+"transport": {
+"count": 5554,
+"exact": true
+},
+"travail": {
+"count": 135958,
+"exact": true
+},
+"travailler": {
+"count": 164261,
+"exact": true
+},
+"travailleur": {
+"count": 4053,
+"exact": true
+},
+"travaux": {
+"count": 5697,
+"exact": true
+},
+"traverser": {
+"count": 28219,
+"exact": true
+},
+"treize": {
+"count": 1344,
+"exact": true
+},
+"tremblement de terre": {
+"count": 599,
+"exact": false
+},
+"trente": {
+"count": 3983,
+"exact": true
+},
+"triangle": {
+"count": 1657,
+"exact": true
+},
+"tribunal": {
+"count": 14391,
+"exact": true
+},
+"trier": {
+"count": 1397,
+"exact": true
+},
+"triste": {
+"count": 27007,
+"exact": true
+},
+"tristesse": {
+"count": 3187,
+"exact": true
+},
+"trois": {
+"count": 132625,
+"exact": true
+},
+"tronc": {
+"count": 1182,
+"exact": true
+},
+"trop": {
+"count": 265575,
+"exact": true
+},
+"trottoir": {
+"count": 2931,
+"exact": true
+},
+"trou": {
+"count": 27310,
+"exact": true
+},
+"troupeau": {
+"count": 2724,
+"exact": true
+},
+"trouver": {
+"count": 464765,
+"exact": true
+},
+"très": {
+"count": 462324,
+"exact": true
+},
+"tu": {
+"count": 4434920,
+"exact": true
+},
+"tuer": {
+"count": 310520,
+"exact": true
+},
+"type": {
+"count": 95913,
+"exact": true
+},
+"télécharger": {
+"count": 2333,
+"exact": true
+},
+"téléphone": {
+"count": 66602,
+"exact": true
+},
+"télévision": {
+"count": 6452,
+"exact": true
+},
+"témoin": {
+"count": 31279,
+"exact": true
+},
+"tête": {
+"count": 135539,
+"exact": true
+},
+"tôt": {
+"count": 44694,
+"exact": true
+},
+"un": {
+"count": 4360896,
+"exact": true
+},
+"univers": {
+"count": 11956,
+"exact": true
+},
+"université": {
+"count": 16864,
+"exact": true
+},
+"urgence": {
+"count": 23018,
+"exact": true
+},
+"urgent": {
+"count": 7940,
+"exact": true
+},
+"usine": {
+"count": 10376,
+"exact": true
+},
+"utile": {
+"count": 16068,
+"exact": true
+},
+"utilisateur": {
+"count": 984,
+"exact": true
+},
+"utiliser": {
+"count": 100573,
+"exact": true
+},
+"vacances": {
+"count": 17653,
+"exact": true
+},
+"vache": {
+"count": 12107,
+"exact": true
+},
+"vague": {
+"count": 8599,
+"exact": true
+},
+"valeur": {
+"count": 15471,
+"exact": true
+},
+"valise": {
+"count": 9986,
+"exact": true
+},
+"vallée": {
+"count": 4499,
+"exact": true
+},
+"valoir": {
+"count": 60646,
+"exact": true
+},
+"valoir la peine": {
+"count": 409,
+"exact": false
+},
+"vendeur": {
+"count": 6399,
+"exact": true
+},
+"vendre": {
+"count": 64262,
+"exact": true
+},
+"vendredi": {
+"count": 13114,
+"exact": true
+},
+"venir": {
+"count": 783167,
+"exact": true
+},
+"vent": {
+"count": 17981,
+"exact": true
+},
+"vente": {
+"count": 11968,
+"exact": true
+},
+"ventre": {
+"count": 10495,
+"exact": true
+},
+"verbe": {
+"count": 628,
+"exact": true
+},
+"verre": {
+"count": 50125,
+"exact": true
+},
+"vers": {
+"count": 76542,
+"exact": true
+},
+"vert": {
+"count": 18110,
+"exact": true
+},
+"veste": {
+"count": 11115,
+"exact": true
+},
+"viande": {
+"count": 12189,
+"exact": true
+},
+"victime": {
+"count": 47830,
+"exact": true
+},
+"victoire": {
+"count": 12447,
+"exact": true
+},
+"vide": {
+"count": 23175,
+"exact": true
+},
+"vider": {
+"count": 31378,
+"exact": true
+},
+"vidéo": {
+"count": 23980,
+"exact": true
+},
+"vie": {
+"count": 326649,
+"exact": true
+},
+"vieillir": {
+"count": 5255,
+"exact": true
+},
+"vieux": {
+"count": 123140,
+"exact": true
+},
+"vif": {
+"count": 13067,
+"exact": true
+},
+"vigne": {
+"count": 768,
+"exact": true
+},
+"village": {
+"count": 19246,
+"exact": true
+},
+"ville": {
+"count": 94715,
+"exact": true
+},
+"ville natale": {
+"count": 261,
+"exact": false
+},
+"vin": {
+"count": 22012,
+"exact": true
+},
+"vinaigre": {
+"count": 1015,
+"exact": true
+},
+"vingt": {
+"count": 6960,
+"exact": true
+},
+"violence": {
+"count": 10461,
+"exact": true
+},
+"virement": {
+"count": 688,
+"exact": true
+},
+"virus": {
+"count": 8923,
+"exact": true
+},
+"vis": {
+"count": 17786,
+"exact": true
+},
+"visa": {
+"count": 2146,
+"exact": true
+},
+"visage": {
+"count": 44352,
+"exact": true
+},
+"visite": {
+"count": 29131,
+"exact": true
+},
+"visiter": {
+"count": 38250,
+"exact": true
+},
+"vite": {
+"count": 125063,
+"exact": true
+},
+"vitesse": {
+"count": 13353,
+"exact": true
+},
+"vivre": {
+"count": 194045,
+"exact": true
+},
+"vocabulaire": {
+"count": 947,
+"exact": true
+},
+"voilà": {
+"count": 189677,
+"exact": true
+},
+"voir": {
+"count": 1269081,
+"exact": true
+},
+"voisin": {
+"count": 19655,
+"exact": true
+},
+"voisinage": {
+"count": 2257,
+"exact": true
+},
+"voiture": {
+"count": 136193,
+"exact": true
+},
+"vol": {
+"count": 24031,
+"exact": true
+},
+"volcan": {
+"count": 1793,
+"exact": true
+},
+"voler": {
+"count": 88005,
+"exact": true
+},
+"volume": {
+"count": 7885,
+"exact": true
+},
+"vomir": {
+"count": 10102,
+"exact": true
+},
+"vote": {
+"count": 11679,
+"exact": true
+},
+"vouloir": {
+"count": 1594364,
+"exact": true
+},
+"vous": {
+"count": 4500162,
+"exact": true
+},
+"voyage": {
+"count": 36916,
+"exact": true
+},
+"voyager": {
+"count": 48458,
+"exact": true
+},
+"vrai": {
+"count": 275890,
+"exact": true
+},
+"vraiment": {
+"count": 423339,
+"exact": true
+},
+"végétarien": {
+"count": 1975,
+"exact": true
+},
+"vélo": {
+"count": 8332,
+"exact": true
+},
+"vérifier": {
+"count": 50403,
+"exact": true
+},
+"vérité": {
+"count": 67057,
+"exact": true
+},
+"vétérinaire": {
+"count": 1686,
+"exact": true
+},
+"vêtement": {
+"count": 20107,
+"exact": true
+},
+"week-end": {
+"count": 255,
+"exact": false
+},
+"y": {
+"count": 1320695,
+"exact": true
+},
+"yaourt": {
+"count": 1508,
+"exact": true
+},
+"yeux": {
+"count": 81633,
+"exact": true
+},
+"zoo": {
+"count": 3737,
+"exact": true
+},
+"zèbre": {
+"count": 664,
+"exact": true
+},
+"zéro": {
+"count": 9827,
+"exact": true
+},
+"à": {
+"count": 4119959,
+"exact": true
+},
+"à cause de": {
+"count": 18686,
+"exact": false
+},
+"à nouveau": {
+"count": 63203,
+"exact": false
+},
+"à peu près": {
+"count": 15664,
+"exact": false
+},
+"âme": {
+"count": 29163,
+"exact": true
+},
+"âne": {
+"count": 3082,
+"exact": true
+},
+"ça marche": {
+"count": 15015,
+"exact": false
+},
+"ça va": {
+"count": 247381,
+"exact": false
+},
+"échanger": {
+"count": 22125,
+"exact": true
+},
+"écharpe": {
+"count": 1860,
+"exact": true
+},
+"échauffement": {
+"count": 403,
+"exact": true
+},
+"échecs": {
+"count": 3232,
+"exact": true
+},
+"échelle": {
+"count": 5794,
+"exact": true
+},
+"échouer": {
+"count": 13486,
+"exact": true
+},
+"école": {
+"count": 69995,
+"exact": true
+},
+"économie": {
+"count": 5990,
+"exact": true
+},
+"écouter": {
+"count": 171948,
+"exact": true
+},
+"écran": {
+"count": 8413,
+"exact": true
+},
+"écrire": {
+"count": 87578,
+"exact": true
+},
+"écrivain": {
+"count": 5648,
+"exact": true
+},
+"écureuil": {
+"count": 2346,
+"exact": true
+},
+"éditeur": {
+"count": 2738,
+"exact": true
+},
+"égal": {
+"count": 10034,
+"exact": true
+},
+"égalité": {
+"count": 2504,
+"exact": true
+},
+"église": {
+"count": 20237,
+"exact": true
+},
+"égoïste": {
+"count": 5740,
+"exact": true
+},
+"élection": {
+"count": 6514,
+"exact": true
+},
+"électricien": {
+"count": 713,
+"exact": true
+},
+"électricité": {
+"count": 5163,
+"exact": true
+},
+"élevage": {
+"count": 880,
+"exact": true
+},
+"éloigner": {
+"count": 16484,
+"exact": true
+},
+"élève": {
+"count": 14264,
+"exact": true
+},
+"élégant": {
+"count": 3581,
+"exact": true
+},
+"éléphant": {
+"count": 4167,
+"exact": true
+},
+"émission": {
+"count": 13166,
+"exact": true
+},
+"émotion": {
+"count": 9152,
+"exact": true
+},
+"émouvant": {
+"count": 1263,
+"exact": true
+},
+"énergie": {
+"count": 17890,
+"exact": true
+},
+"épais": {
+"count": 2783,
+"exact": true
+},
+"épaisseur": {
+"count": 642,
+"exact": true
+},
+"épaule": {
+"count": 10278,
+"exact": true
+},
+"épeler": {
+"count": 1384,
+"exact": true
+},
+"épice": {
+"count": 1595,
+"exact": true
+},
+"épicé": {
+"count": 1366,
+"exact": true
+},
+"épinard": {
+"count": 662,
+"exact": true
+},
+"équation": {
+"count": 1572,
+"exact": true
+},
+"équipe": {
+"count": 65935,
+"exact": true
+},
+"étagère": {
+"count": 1925,
+"exact": true
+},
+"état": {
+"count": 50016,
+"exact": true
+},
+"éteindre": {
+"count": 18369,
+"exact": true
+},
+"éternuer": {
+"count": 1029,
+"exact": true
+},
+"étiquette": {
+"count": 2917,
+"exact": true
+},
+"étoile": {
+"count": 17031,
+"exact": true
+},
+"étonnant": {
+"count": 8478,
+"exact": true
+},
+"étonner": {
+"count": 19609,
+"exact": true
+},
+"étrange": {
+"count": 27885,
+"exact": true
+},
+"étranger": {
+"count": 23048,
+"exact": true
+},
+"étroit": {
+"count": 2439,
+"exact": true
+},
+"étude": {
+"count": 14189,
+"exact": true
+},
+"étudiant": {
+"count": 17157,
+"exact": true
+},
+"étudier": {
+"count": 26554,
+"exact": true
+},
+"été": {
+"count": 433568,
+"exact": true
+},
+"évidemment": {
+"count": 14516,
+"exact": true
+},
+"évident": {
+"count": 11508,
+"exact": true
+},
+"éviter": {
+"count": 32857,
+"exact": true
+},
+"événement": {
+"count": 9255,
+"exact": true
+},
+"être": {
+"count": 13524620,
+"exact": true
+},
+"être en retard": {
+"count": 9866,
+"exact": false
+},
+"être à l'heure": {
+"count": 27113,
+"exact": false
+},
+"île": {
+"count": 17269,
+"exact": true
+},
+"œil": {
+"count": 20209,
+"exact": true
+},
+"œuf": {
+"count": 2705,
+"exact": true
+}
+}

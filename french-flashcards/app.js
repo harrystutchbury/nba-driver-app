@@ -165,7 +165,7 @@
     var art = article(current);
     var french = art ? art + (art === "l'" ? "" : " ") + current.fr : current.fr;
 
-    $("cardRank").textContent = "#" + current.rank;
+    $("cardRank").textContent = "#" + current.rank + (current.approx ? " ≈" : "");
     $("cardPos").textContent = POS_LABEL[current.pos] || "";
     prompt.textContent = toFrench ? current.en : french;
     answer.textContent = toFrench ? french : current.en;
@@ -289,7 +289,7 @@
       var tr = document.createElement("tr");
       var art = article(w);
       tr.innerHTML =
-        "<td>" + w.rank + "</td>" +
+        "<td>" + w.rank + (w.approx ? " ≈" : "") + "</td>" +
         '<td class="fr"></td>' +
         "<td></td>" +
         "<td>" + (POS_LABEL[w.pos] || "") + "</td>" +
