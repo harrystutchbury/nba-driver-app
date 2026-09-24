@@ -1,0 +1,209 @@
+/* Life PMO — uses Obsidian theme variables throughout so light/dark themes just work. */
+
+.life-pmo-planner,
+.life-pmo-dashboard {
+  --pmo-green: var(--color-green);
+  --pmo-amber: var(--color-orange);
+  --pmo-red: var(--color-red);
+  --pmo-accent: var(--interactive-accent);
+  --pmo-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 16px;
+}
+
+/* ---- Header & controls ---- */
+.life-pmo-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.life-pmo-nav, .life-pmo-actions, .life-pmo-tabs { display: flex; align-items: center; gap: 4px; }
+.life-pmo-title { margin: 0 0 0 8px; font-size: var(--font-ui-large); }
+.life-pmo-btn { padding: 4px 10px; height: auto; }
+.life-pmo-tab { background: transparent; box-shadow: none; border-bottom: 2px solid transparent; border-radius: 0; }
+.life-pmo-tab.is-active { border-bottom-color: var(--pmo-accent); color: var(--text-normal); font-weight: var(--font-semibold); }
+.life-pmo-hint { color: var(--text-muted); font-size: var(--font-ui-smaller); }
+.life-pmo-empty { color: var(--text-muted); padding: 12px 0; }
+.life-pmo-warning {
+  background: rgba(var(--color-orange-rgb), 0.12);
+  border-left: 3px solid var(--pmo-amber);
+  padding: 6px 10px;
+  border-radius: var(--pmo-radius);
+  font-size: var(--font-ui-small);
+}
+.life-pmo-link { cursor: pointer; }
+.life-pmo-link:hover { color: var(--text-accent); text-decoration: underline; }
+
+/* ---- Stats ---- */
+.life-pmo-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 8px; }
+.life-pmo-stat { background: var(--background-secondary); border-radius: var(--pmo-radius); padding: 6px 10px; }
+.life-pmo-stat-value { font-size: 1.3em; font-weight: var(--font-bold); font-variant-numeric: tabular-nums; }
+.life-pmo-stat-label { color: var(--text-muted); font-size: var(--font-ui-smaller); }
+.life-pmo-stat.is-over .life-pmo-stat-value, .life-pmo-stat.is-red .life-pmo-stat-value { color: var(--pmo-red); }
+.life-pmo-stat.is-amber .life-pmo-stat-value { color: var(--pmo-amber); }
+.life-pmo-stat.is-green .life-pmo-stat-value, .life-pmo-stat.is-free .life-pmo-stat-value { color: var(--pmo-green); }
+
+.life-pmo-capacity { display: flex; height: 6px; border-radius: 3px; background: var(--background-modifier-border); overflow: hidden; }
+.life-pmo-capacity .seg.is-meetings { background: var(--color-blue); }
+.life-pmo-capacity .seg.is-planned { background: var(--pmo-accent); }
+
+/* ---- Chips ---- */
+.life-pmo-chip {
+  display: inline-block;
+  font-size: var(--font-ui-smaller);
+  padding: 0 6px;
+  border-radius: 10px;
+  background: var(--background-modifier-hover);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.life-pmo-chip.is-overdue { background: rgba(var(--color-red-rgb), 0.15); color: var(--pmo-red); }
+.life-pmo-chip.is-soon { background: rgba(var(--color-orange-rgb), 0.15); color: var(--pmo-amber); }
+.life-pmo-chip.is-project { color: var(--text-accent); }
+
+/* ---- Task rows ---- */
+.life-pmo-task {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding: 6px 8px;
+  border-radius: var(--pmo-radius);
+  border-left: 3px solid transparent;
+  background: var(--background-primary);
+}
+.life-pmo-task:hover { background: var(--background-modifier-hover); }
+.life-pmo-task[draggable="true"] { cursor: grab; }
+.life-pmo-task.is-dragging { opacity: 0.4; }
+.life-pmo-task.is-done .life-pmo-task-text { text-decoration: line-through; color: var(--text-faint); }
+.life-pmo-task input { margin-top: 3px; }
+.life-pmo-task-body { flex: 1; min-width: 0; cursor: pointer; }
+.life-pmo-task-text { overflow-wrap: anywhere; }
+.life-pmo-task-meta { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.prio-5 { border-left-color: var(--pmo-red) !important; }
+.prio-4 { border-left-color: var(--pmo-amber) !important; }
+.prio-3 { border-left-color: var(--color-yellow) !important; }
+.prio-1, .prio-0 { border-left-color: var(--background-modifier-border) !important; }
+
+/* ---- Planner layout ---- */
+.life-pmo-planner-main { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 12px; flex: 1; min-height: 0; }
+.life-pmo-planner-day { display: flex; flex-direction: column; min-height: 0; }
+.life-pmo-planner-queue { overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+.life-pmo-planner-queue h4 { margin: 0; }
+.life-pmo-queue-list { display: flex; flex-direction: column; gap: 4px; }
+.life-pmo-queue-list.is-backlog { opacity: 0.85; }
+.life-pmo-backlog-toggle { align-self: flex-start; }
+.life-pmo-planner { height: 100%; }
+
+@media (max-width: 700px) {
+  .life-pmo-planner-main { grid-template-columns: 1fr; }
+  .life-pmo-planner-queue { max-height: 40vh; }
+}
+
+.life-pmo-allday { display: flex; flex-wrap: wrap; gap: 4px; padding-bottom: 6px; }
+.life-pmo-allday-event {
+  --event-color: var(--color-blue);
+  background: color-mix(in srgb, var(--event-color) 18%, transparent);
+  border-left: 3px solid var(--event-color);
+  border-radius: 4px;
+  padding: 1px 8px;
+  font-size: var(--font-ui-smaller);
+}
+
+.life-pmo-timeline-scroll { overflow-y: auto; flex: 1; min-height: 300px; border: 1px solid var(--background-modifier-border); border-radius: var(--pmo-radius); }
+.life-pmo-timeline { position: relative; }
+.life-pmo-timeline.is-drop-target { background: rgba(var(--interactive-accent-rgb), 0.04); }
+.life-pmo-hour { position: absolute; left: 0; right: 0; border-top: 1px solid var(--background-modifier-border); pointer-events: none; }
+.life-pmo-hour-label { position: absolute; left: 4px; top: 2px; font-size: var(--font-ui-smaller); color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.life-pmo-free {
+  position: absolute;
+  left: 3.5em;
+  right: 0;
+  background: repeating-linear-gradient(135deg, transparent 0 6px, rgba(var(--color-green-rgb), 0.05) 6px 12px);
+  pointer-events: none;
+}
+.life-pmo-now { position: absolute; left: 3em; right: 0; height: 2px; background: var(--pmo-red); z-index: 3; pointer-events: none; }
+.life-pmo-now::before { content: ""; position: absolute; left: -4px; top: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--pmo-red); }
+
+.life-pmo-item {
+  position: absolute;
+  z-index: 2;
+  overflow: hidden;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: var(--font-ui-smaller);
+  line-height: 1.3;
+}
+.life-pmo-item-title { font-weight: var(--font-semibold); display: flex; gap: 4px; align-items: center; overflow: hidden; text-overflow: ellipsis; }
+.life-pmo-item-meta { color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.life-pmo-item.is-event {
+  --event-color: var(--color-blue);
+  background: color-mix(in srgb, var(--event-color) 16%, var(--background-primary));
+  border-left: 3px solid var(--event-color);
+}
+.life-pmo-item.busy-tentative { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--event-color) 14%, var(--background-primary)) 0 6px, var(--background-primary) 6px 12px); }
+.life-pmo-item.busy-free { opacity: 0.6; border-left-style: dashed; }
+.life-pmo-item.is-task {
+  background: rgba(var(--interactive-accent-rgb), 0.18);
+  border-left: 3px solid var(--pmo-accent);
+  cursor: grab;
+}
+.life-pmo-item.is-task.is-done { opacity: 0.55; }
+.life-pmo-item.is-task.is-done .life-pmo-item-title span { text-decoration: line-through; }
+.life-pmo-item input { margin: 0; }
+
+/* ---- Dashboard ---- */
+.life-pmo-body { display: flex; flex-direction: column; gap: 12px; }
+.life-pmo-filter { display: flex; flex-wrap: wrap; gap: 6px; }
+.life-pmo-chip-btn { padding: 2px 10px; height: auto; border-radius: 12px; font-size: var(--font-ui-small); }
+.life-pmo-chip-btn.is-active { background: var(--interactive-accent); color: var(--text-on-accent); }
+.life-pmo-area h3 { margin: 8px 0; }
+.life-pmo-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.life-pmo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--background-secondary);
+  border-radius: var(--pmo-radius);
+  padding: 10px 12px;
+  border-top: 3px solid var(--background-modifier-border);
+}
+.life-pmo-card.health-green { border-top-color: var(--pmo-green); }
+.life-pmo-card.health-amber { border-top-color: var(--pmo-amber); }
+.life-pmo-card.health-red { border-top-color: var(--pmo-red); }
+.life-pmo-card-top { display: flex; align-items: center; gap: 6px; }
+.life-pmo-card-title { font-weight: var(--font-semibold); flex: 1; }
+.life-pmo-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text-faint); flex: none; }
+.health-green .life-pmo-dot { background: var(--pmo-green); }
+.health-amber .life-pmo-dot { background: var(--pmo-amber); }
+.health-red .life-pmo-dot { background: var(--pmo-red); }
+.life-pmo-card-outcome { color: var(--text-muted); font-size: var(--font-ui-small); font-style: italic; }
+.life-pmo-card-meta, .life-pmo-card-label { color: var(--text-muted); font-size: var(--font-ui-smaller); }
+.life-pmo-card-label { text-transform: uppercase; letter-spacing: 0.05em; }
+.life-pmo-card-reasons { color: var(--pmo-amber); font-size: var(--font-ui-smaller); }
+.health-red .life-pmo-card-reasons { color: var(--pmo-red); }
+.life-pmo-progress { height: 4px; background: var(--background-modifier-border); border-radius: 2px; overflow: hidden; }
+.life-pmo-progress-fill { height: 100%; background: var(--pmo-accent); }
+.life-pmo-parked summary { cursor: pointer; color: var(--text-muted); }
+.life-pmo-parked-row { display: flex; gap: 8px; align-items: center; padding: 4px 0 4px 12px; }
+
+.life-pmo-matrix { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 700px) { .life-pmo-matrix { grid-template-columns: 1fr; } }
+.life-pmo-quadrant { background: var(--background-secondary); border-radius: var(--pmo-radius); padding: 8px 10px; border-top: 3px solid; min-height: 120px; }
+.life-pmo-quadrant h4 { margin: 0 0 6px; font-size: var(--font-ui-small); }
+.life-pmo-quadrant-list { display: flex; flex-direction: column; gap: 3px; }
+.q-do { border-top-color: var(--pmo-red); }
+.q-schedule { border-top-color: var(--pmo-accent); }
+.q-delegate { border-top-color: var(--pmo-amber); }
+.q-drop { border-top-color: var(--background-modifier-border); }
+
+.life-pmo-agenda-day { display: flex; flex-direction: column; gap: 4px; padding-bottom: 10px; border-bottom: 1px solid var(--background-modifier-border); }
+.life-pmo-agenda-head { display: flex; align-items: center; gap: 10px; }
+.life-pmo-agenda-date { font-weight: var(--font-semibold); min-width: 8em; }
+.life-pmo-load { flex: 1; max-width: 200px; height: 6px; background: var(--background-modifier-border); border-radius: 3px; overflow: hidden; }
+.life-pmo-load-fill { height: 100%; background: var(--color-blue); }
+.life-pmo-agenda-events { display: flex; flex-direction: column; gap: 2px; padding-left: 8px; }
+.life-pmo-agenda-event { --event-color: var(--color-blue); border-left: 3px solid var(--event-color); padding-left: 8px; font-size: var(--font-ui-small); }
+.life-pmo-agenda-event.busy-free { opacity: 0.6; }
+.life-pmo-agenda-time { color: var(--text-muted); font-variant-numeric: tabular-nums; margin-right: 8px; }
+
+/* ---- Settings / modals ---- */
+.life-pmo-url-input { width: 22em; }
+.life-pmo-wide { width: 100%; }

@@ -1,0 +1,9 @@
+{
+  "id": "life-pmo",
+  "name": "Life PMO",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Run your life like a portfolio: projects, areas, prioritised tasks, a daily time-block planner over your Outlook calendar, and generated weekly reviews.",
+  "author": "Harry Stutchbury",
+  "isDesktopOnly": false
+}

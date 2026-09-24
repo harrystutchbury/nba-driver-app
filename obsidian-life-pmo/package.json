@@ -1,0 +1,21 @@
+{
+  "name": "obsidian-life-pmo",
+  "version": "0.1.0",
+  "description": "Life PMO: projects, areas, prioritised tasks and a daily planner overlaid on your Outlook calendar.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "obsidian": "^1.5.7",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  }
+}
