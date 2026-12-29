@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relationship Compatibility Scorecard</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e2e0da; --accent:#2f6f5e; --warn:#b5530b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 0 0 10px; }
+  .sub { color:var(--muted); margin:0 0 20px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:18px; }
+  pre { white-space:pre-wrap; word-break:break-word; background:#f3f2ee; border:1px solid var(--line); border-radius:8px; padding:12px; font-size:.82rem; max-height:260px; overflow:auto; margin:10px 0 0; }
+  textarea { width:100%; min-height:160px; padding:10px; border:1px solid var(--line); border-radius:8px; font-family: ui-monospace, Menlo, monospace; font-size:.82rem; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:9px 16px; font:inherit; cursor:pointer; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  label { font-weight:600; font-size:.9rem; display:block; margin-bottom:6px; }
+  .error { color:var(--warn); font-weight:600; margin-top:10px; }
+  .hero { text-align:center; }
+  .score { font-size:3.2rem; font-weight:700; color:var(--accent); line-height:1; }
+  .verdict { color:var(--muted); margin-top:6px; }
+  .dim { margin:14px 0; }
+  .dim-head { display:flex; justify-content:space-between; font-size:.9rem; font-weight:600; }
+  .flag { color:var(--warn); font-weight:600; }
+  .bars { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:6px; font-size:.8rem; color:var(--muted); }
+  .bar { height:8px; background:#ecebe6; border-radius:4px; overflow:hidden; margin-top:3px; }
+  .bar > span { display:block; height:100%; background:#7aa89a; }
+  .bar.b > span { background:#c9a46a; }
+  ul { margin:6px 0 12px; padding-left:20px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  h3 { font-size:1rem; margin:0 0 6px; }
+  @media (max-width:640px) { .row, .cols { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Relationship Compatibility Scorecard</h1>
+  <p class="sub">Two people, one AI interview each, one scorecard. Nothing is sent anywhere; everything stays in this browser.</p>
+
+  <section class="card">
+    <h2>1. Interview prompt</h2>
+    <p>Send this page to the other person. Each of you copies the prompt into your own AI chat, answers its questions, and keeps the JSON it returns.</p>
+    <button id="copy">Copy prompt</button>
+    <pre id="prompt-view"></pre>
+  </section>
+
+  <section class="card">
+    <h2>2. Paste both results</h2>
+    <div class="row">
+      <div>
+        <label for="a">Person A JSON</label>
+        <textarea id="a"></textarea>
+      </div>
+      <div>
+        <label for="b">Person B JSON</label>
+        <textarea id="b"></textarea>
+      </div>
+    </div>
+    <p><button id="build">Build scorecard</button></p>
+    <div id="error" class="error"></div>
+  </section>
+
+  <div id="result"></div>
+</main>
+
+<script type="text/plain" id="prompt-src">I am building a relationship compatibility profile about myself. Interview me, then score me.
+
+Interview rules:
+- Start by asking my name.
+- Ask one question at a time, 8 to 12 questions in total.
+- Cover: how I show affection; how much closeness and how much alone time I need; how I communicate when something bothers me; whether I confront conflict, delay it, or avoid it; how open I am about feelings; whether I plan or go with the flow; what I need from a partner; my deal-breakers.
+- Ask a follow-up when an answer is vague.
+- When I say I am done, or after the last question, reply with ONLY one JSON code block. No other text.
+
+JSON shape:
+{
+  "name": "string",
+  "dimensions": {
+    "closeness_need": 1-10,
+    "alone_time_need": 1-10,
+    "affection_expression": 1-10,
+    "directness": 1-10,
+    "conflict_approach": 1-10,
+    "emotional_openness": 1-10,
+    "planning_style": 1-10
+  },
+  "summary": "2-3 sentences on how I act in a relationship",
+  "needs": ["3-5 short items: what I need from a partner"],
+  "deal_breakers": ["short items, may be empty"],
+  "watch_outs": ["short items on likely friction points, may be empty"]
+}
+
+Scoring rules:
+- Every dimension is an integer from 1 to 10 with these meanings:
+  closeness_need: 1 = very independent, 10 = needs constant closeness
+  alone_time_need: 1 = needs very little alone time, 10 = needs a lot
+  affection_expression: 1 = rarely shows affection, 10 = very demonstrative
+  directness: 1 = hints and indirect, 10 = says things plainly
+  conflict_approach: 1 = avoids or delays conflict, 10 = raises it immediately
+  emotional_openness: 1 = keeps feelings private, 10 = shares openly
+  planning_style: 1 = spontaneous, 10 = plans everything
+- Score only from what I actually said. If something is unclear, use 5.</script>
+
+<script>
+  const DIMS = [
+    ["closeness_need", "Closeness needed"],
+    ["alone_time_need", "Alone time needed"],
+    ["affection_expression", "Affection shown"],
+    ["directness", "Directness"],
+    ["conflict_approach", "Conflict approach (1 avoids, 10 confronts)"],
+    ["emotional_openness", "Emotional openness"],
+    ["planning_style", "Planning (1 spontaneous, 10 planned)"]
+  ];
+  const GAP_FLAG = 6;
+
+  // ---------- helpers ----------
+  const arr = v => Array.isArray(v) ? v.map(String) : [];
+
+  function el(tag, cls, ...kids) {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    for (const k of kids.flat()) {
+      if (k === null || k === undefined || k === "") continue;
+      n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+    }
+    return n;
+  }
+
+  function bar(name, value, cls) {
+    const fill = el("span");
+    fill.style.width = (value * 10) + "%";
+    return el("div", "", el("div", "", `${name}: ${value}/10`), el("div", "bar " + cls, fill));
+  }
+
+  // ---------- parsing ----------
+  function parseProfile(raw, label) {
+    const text = raw.trim();
+    if (!text) throw new Error(`${label}: paste the JSON first.`);
+    const start = text.indexOf("{");
+    const end = text.lastIndexOf("}");
+    if (start < 0 || end <= start) throw new Error(`${label}: no JSON object found.`);
+    let obj;
+    try {
+      obj = JSON.parse(text.slice(start, end + 1));
+    } catch (e) {
+      throw new Error(`${label}: JSON does not parse (${e.message}).`);
+    }
+    const d = obj.dimensions || {};
+    for (const [key] of DIMS) {
+      const v = d[key];
+      if (!Number.isInteger(v) || v < 1 || v > 10) {
+        throw new Error(`${label}: dimensions.${key} must be an integer from 1 to 10.`);
+      }
+    }
+    return {
+      name: String(obj.name || label),
+      dimensions: Object.fromEntries(DIMS.map(([k]) => [k, d[k]])),
+      summary: String(obj.summary || ""),
+      needs: arr(obj.needs),
+      deal_breakers: arr(obj.deal_breakers),
+      watch_outs: arr(obj.watch_outs)
+    };
+  }
+
+  // ---------- scoring ----------
+  // Per dimension: 100 when identical, 0 when 9 points apart. Overall = mean.
+  function score(a, b) {
+    const rows = DIMS.map(([k, label]) => {
+      const x = a.dimensions[k];
+      const y = b.dimensions[k];
+      return { label, x, y, gap: Math.abs(x - y), match: Math.round(100 - (Math.abs(x - y) / 9) * 100) };
+    });
+    const overall = Math.round(rows.reduce((s, r) => s + r.match, 0) / rows.length);
+    return { rows, overall };
+  }
+
+  function verdictFor(s) {
+    if (s >= 85) return "Strong match";
+    if (s >= 70) return "Good match";
+    if (s >= 55) return "Workable with effort";
+    return "High friction";
+  }
+
+  // ---------- rendering ----------
+  function profileCard(p) {
+    return el("div", "card",
+      el("h3", "", p.name),
+      el("p", "", p.summary),
+      el("strong", "", "Needs"), list(p.needs),
+      p.deal_breakers.length ? el("strong", "", "Deal-breakers") : "", p.deal_breakers.length ? list(p.deal_breakers) : "",
+      p.watch_outs.length ? el("strong", "", "Watch-outs") : "", p.watch_outs.length ? list(p.watch_outs) : ""
+    );
+  }
+
+  function list(items) {
+    if (!items.length) return el("ul", "", el("li", "", "none given"));
+    return el("ul", "", items.map(i => el("li", "", i)));
+  }
+
+  function renderScorecard(A, B, res) {
+    const out = document.getElementById("result");
+    out.replaceChildren();
+
+    out.append(el("section", "card hero",
+      el("div", "score", res.overall),
+      el("div", "verdict", `${verdictFor(res.overall)} · ${A.name} & ${B.name}`)
+    ));
+
+    const dims = res.rows.map(r => {
+      const flag = r.gap >= GAP_FLAG ? el("span", "flag", " · friction") : "";
+      return el("div", "dim",
+        el("div", "dim-head", el("span", "", r.label), el("span", "", `${r.match}%`, flag)),
+        el("div", "bars", bar(A.name, r.x, "a"), bar(B.name, r.y, "b"))
+      );
+    });
+    out.append(el("section", "card", el("h2", "", "Dimensions"), dims));
+
+    out.append(el("div", "cols", profileCard(A), profileCard(B)));
+  }
+
+  // ---------- storage & wiring ----------
+  const PROMPT = document.getElementById("prompt-src").textContent.trim();
+  document.getElementById("prompt-view").textContent = PROMPT;
+
+  const inputs = { a: document.getElementById("a"), b: document.getElementById("b") };
+  for (const k of Object.keys(inputs)) {
+    inputs[k].value = localStorage.getItem("rsc-" + k) || "";
+    inputs[k].addEventListener("input", () => localStorage.setItem("rsc-" + k, inputs[k].value));
+  }
+
+  document.getElementById("copy").onclick = async (e) => {
+    try {
+      await navigator.clipboard.writeText(PROMPT);
+      e.target.textContent = "Copied";
+    } catch {
+      const r = document.createRange();
+      r.selectNodeContents(document.getElementById("prompt-view"));
+      getSelection().removeAllRanges();
+      getSelection().addRange(r);
+      e.target.textContent = "Press Ctrl+C";
+    }
+    setTimeout(() => e.target.textContent = "Copy prompt", 1500);
+  };
+
+  document.getElementById("build").onclick = () => {
+    const err = document.getElementById("error");
+    err.textContent = "";
+    try {
+      const A = parseProfile(inputs.a.value, "Person A");
+      const B = parseProfile(inputs.b.value, "Person B");
+      renderScorecard(A, B, score(A, B));
+    } catch (e) {
+      err.textContent = e.message;
+    }
+  };
+</script>
+</body>
+</html>
