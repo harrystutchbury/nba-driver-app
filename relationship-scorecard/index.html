@@ -16,9 +16,9 @@
   pre { white-space:pre-wrap; word-break:break-word; background:#f3f2ee; border:1px solid var(--line); border-radius:8px; padding:12px; font-size:.82rem; max-height:260px; overflow:auto; margin:10px 0 0; }
   textarea { width:100%; min-height:160px; padding:10px; border:1px solid var(--line); border-radius:8px; font-family: ui-monospace, Menlo, monospace; font-size:.82rem; }
   button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:9px 16px; font:inherit; cursor:pointer; }
-  .row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  label { font-weight:600; font-size:.9rem; display:block; margin-bottom:6px; }
+  button:disabled { opacity:.5; cursor:default; }
   .error { color:var(--warn); font-weight:600; margin-top:10px; }
+  .status { color:var(--muted); font-size:.9rem; margin-top:8px; }
   .hero { text-align:center; }
   .score { font-size:3.2rem; font-weight:700; color:var(--accent); line-height:1; }
   .verdict { color:var(--muted); margin-top:6px; }
@@ -29,38 +29,36 @@
   .bar { height:8px; background:#ecebe6; border-radius:4px; overflow:hidden; margin-top:3px; }
   .bar > span { display:block; height:100%; background:#7aa89a; }
   .bar.b > span { background:#c9a46a; }
-  ul { margin:6px 0 12px; padding-left:20px; }
-  .cols { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  h3 { font-size:1rem; margin:0 0 6px; }
-  @media (max-width:640px) { .row, .cols { grid-template-columns:1fr; } }
+  [hidden] { display:none !important; }
 </style>
 </head>
 <body>
 <main>
   <h1>Relationship Compatibility Scorecard</h1>
-  <p class="sub">Two people, one AI-written profile each, one scorecard. Nothing is sent anywhere; everything stays in this browser.</p>
+  <p class="sub">Each person submits their own AI-written profile. Only names and seven scores are shared. Your full response stays on your screen and is not stored.</p>
 
   <section class="card">
     <h2>1. Prompt</h2>
-    <p>Each person copies the prompt into the AI assistant they already use and keeps the JSON it returns. No questions are asked; the assistant scores from what it already knows about you.</p>
+    <p>Copy this into the AI assistant you already use. It writes a profile from what the assistant already knows about you. No questions are asked.</p>
     <button id="copy">Copy prompt</button>
     <pre id="prompt-view"></pre>
   </section>
 
   <section class="card">
-    <h2>2. Paste both results</h2>
-    <div class="row">
-      <div>
-        <label for="a">Person A JSON</label>
-        <textarea id="a"></textarea>
-      </div>
-      <div>
-        <label for="b">Person B JSON</label>
-        <textarea id="b"></textarea>
-      </div>
-    </div>
-    <p><button id="build">Build scorecard</button></p>
+    <h2>2. Your response</h2>
+    <p>Paste the JSON the assistant returned.</p>
+    <textarea id="json" placeholder="Paste the JSON block here"></textarea>
+    <p><button id="submit" disabled>Submit</button> <span class="status" id="status">Connecting to shared store…</span></p>
     <div id="error" class="error"></div>
+    <div id="mine" hidden>
+      <h2 style="margin-top:14px">Your submission (only you see this)</h2>
+      <pre id="mine-text"></pre>
+    </div>
+  </section>
+
+  <section class="card" id="waiting" hidden>
+    <h2>Scorecard</h2>
+    <p class="status" id="waiting-text"></p>
   </section>
 
   <div id="result"></div>
@@ -91,16 +89,14 @@ JSON shape:
   "watch_outs": ["short items on likely friction points, may be empty"]
 }
 
-Scoring rules:
-- Every dimension is an integer from 1 to 10 with these meanings:
+Scoring meanings:
   closeness_need: 1 = very independent, 10 = needs constant closeness
   alone_time_need: 1 = needs very little alone time, 10 = needs a lot
   affection_expression: 1 = rarely shows affection, 10 = very demonstrative
   directness: 1 = hints and indirect, 10 = says things plainly
   conflict_approach: 1 = avoids or delays conflict, 10 = raises it immediately
   emotional_openness: 1 = keeps feelings private, 10 = shares openly
-  planning_style: 1 = spontaneous, 10 = plans everything
-- Score only from what I actually said. If something is unclear, use 5.</script>
+  planning_style: 1 = spontaneous, 10 = plans everything</script>
 
 <script>
   const DIMS = [
@@ -113,10 +109,9 @@ Scoring rules:
     ["planning_style", "Planning (1 spontaneous, 10 planned)"]
   ];
   const GAP_FLAG = 6;
+  const $ = id => document.getElementById(id);
 
-  // ---------- helpers ----------
-  const arr = v => Array.isArray(v) ? v.map(String) : [];
-
+  // ---------- DOM helper (all text via textContent) ----------
   function el(tag, cls, ...kids) {
     const n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -126,55 +121,44 @@ Scoring rules:
     }
     return n;
   }
-
   function bar(name, value, cls) {
     const fill = el("span");
     fill.style.width = (value * 10) + "%";
     return el("div", "", el("div", "", `${name}: ${value}/10`), el("div", "bar " + cls, fill));
   }
 
-  // ---------- parsing ----------
-  function parseProfile(raw, label) {
+  // ---------- parsing & scoring ----------
+  function parseResponse(raw) {
     const text = raw.trim();
-    if (!text) throw new Error(`${label}: paste the JSON first.`);
+    if (!text) throw new Error("Paste the JSON first.");
     const start = text.indexOf("{");
     const end = text.lastIndexOf("}");
-    if (start < 0 || end <= start) throw new Error(`${label}: no JSON object found.`);
+    if (start < 0 || end <= start) throw new Error("No JSON object found.");
     let obj;
-    try {
-      obj = JSON.parse(text.slice(start, end + 1));
-    } catch (e) {
-      throw new Error(`${label}: JSON does not parse (${e.message}).`);
-    }
+    try { obj = JSON.parse(text.slice(start, end + 1)); }
+    catch (e) { throw new Error("JSON does not parse (" + e.message + ")."); }
     const d = obj.dimensions || {};
     for (const [key] of DIMS) {
       const v = d[key];
       if (!Number.isInteger(v) || v < 1 || v > 10) {
-        throw new Error(`${label}: dimensions.${key} must be an integer from 1 to 10.`);
+        throw new Error(`dimensions.${key} must be an integer from 1 to 10.`);
       }
     }
     return {
-      name: String(obj.name || label),
-      dimensions: Object.fromEntries(DIMS.map(([k]) => [k, d[k]])),
-      summary: String(obj.summary || ""),
-      needs: arr(obj.needs),
-      deal_breakers: arr(obj.deal_breakers),
-      watch_outs: arr(obj.watch_outs)
+      name: String(obj.name || "Unnamed").slice(0, 60),
+      dimensions: Object.fromEntries(DIMS.map(([k]) => [k, d[k]]))
     };
   }
 
-  // ---------- scoring ----------
-  // Per dimension: 100 when identical, 0 when 9 points apart. Overall = mean.
+  // Per dimension: 100 when identical, 0 when 9 apart. Overall = mean.
   function score(a, b) {
     const rows = DIMS.map(([k, label]) => {
-      const x = a.dimensions[k];
-      const y = b.dimensions[k];
+      const x = a.dimensions[k], y = b.dimensions[k];
       return { label, x, y, gap: Math.abs(x - y), match: Math.round(100 - (Math.abs(x - y) / 9) * 100) };
     });
     const overall = Math.round(rows.reduce((s, r) => s + r.match, 0) / rows.length);
     return { rows, overall };
   }
-
   function verdictFor(s) {
     if (s >= 85) return "Strong match";
     if (s >= 70) return "Good match";
@@ -183,77 +167,95 @@ Scoring rules:
   }
 
   // ---------- rendering ----------
-  function profileCard(p) {
-    return el("div", "card",
-      el("h3", "", p.name),
-      el("p", "", p.summary),
-      el("strong", "", "Needs"), list(p.needs),
-      p.deal_breakers.length ? el("strong", "", "Deal-breakers") : "", p.deal_breakers.length ? list(p.deal_breakers) : "",
-      p.watch_outs.length ? el("strong", "", "Watch-outs") : "", p.watch_outs.length ? list(p.watch_outs) : ""
+  function renderScorecard(A, B) {
+    const res = score(A, B);
+    const out = $("result");
+    out.replaceChildren();
+    out.append(el("section", "card hero",
+      el("div", "score", res.overall),
+      el("div", "verdict", `${verdictFor(res.overall)} · ${A.name} & ${B.name}`)));
+    const dims = res.rows.map(r => el("div", "dim",
+      el("div", "dim-head",
+        el("span", "", r.label),
+        el("span", "", `${r.match}%`, r.gap >= GAP_FLAG ? el("span", "flag", " · friction") : "")),
+      el("div", "bars", bar(A.name, r.x, "a"), bar(B.name, r.y, "b"))));
+    out.append(el("section", "card", el("h2", "", "Dimensions"), dims));
+  }
+
+  // ---------- shared store ----------
+  let db = null, myId = null;
+
+  function setStatus(msg) { $("status").textContent = msg; }
+
+  function onScoresChanged(docs) {
+    const rows = docs.filter(d => d.exists).map(d => ({ id: d.id, ...d.data() }))
+      .sort((a, b) => a.submittedAt - b.submittedAt);
+    const mine = rows.find(r => r.id === myId);
+    $("waiting").hidden = true;
+    $("result").replaceChildren();
+
+    if (!mine) { $("waiting").hidden = false; $("waiting-text").textContent = "Submit your response to see the scorecard."; return; }
+    if (rows.length < 2) { $("waiting").hidden = false; $("waiting-text").textContent = "Waiting for the other person to submit."; return; }
+    if (rows.length > 2) { $("waiting").hidden = false; $("waiting-text").textContent = "More than two submissions are in this shared store. Scorecard not shown."; return; }
+    renderScorecard(rows[0], rows[1]);
+  }
+
+  async function connect() {
+    const claude = window.claude;
+    if (!claude || typeof claude.use !== "function") {
+      setStatus("Shared store unavailable. Open the published artifact to use this.");
+      return;
+    }
+    const [dbNs, user] = await Promise.all([claude.use("db"), claude.use("user")]);
+    if (!dbNs || !user) { setStatus("Shared store unavailable in this view."); return; }
+    db = dbNs;
+    myId = await user.id();
+    if (!myId) { setStatus("Cannot identify you; shared store unavailable."); return; }
+    $("submit").disabled = false;
+    setStatus("Connected.");
+    db.collection("scores").onSnapshot(
+      snap => onScoresChanged(snap.docs),
+      e => setStatus("Store error: " + e.message)
     );
   }
 
-  function list(items) {
-    if (!items.length) return el("ul", "", el("li", "", "none given"));
-    return el("ul", "", items.map(i => el("li", "", i)));
-  }
+  // ---------- wiring ----------
+  const PROMPT = $("prompt-src").textContent.trim();
+  $("prompt-view").textContent = PROMPT;
 
-  function renderScorecard(A, B, res) {
-    const out = document.getElementById("result");
-    out.replaceChildren();
-
-    out.append(el("section", "card hero",
-      el("div", "score", res.overall),
-      el("div", "verdict", `${verdictFor(res.overall)} · ${A.name} & ${B.name}`)
-    ));
-
-    const dims = res.rows.map(r => {
-      const flag = r.gap >= GAP_FLAG ? el("span", "flag", " · friction") : "";
-      return el("div", "dim",
-        el("div", "dim-head", el("span", "", r.label), el("span", "", `${r.match}%`, flag)),
-        el("div", "bars", bar(A.name, r.x, "a"), bar(B.name, r.y, "b"))
-      );
-    });
-    out.append(el("section", "card", el("h2", "", "Dimensions"), dims));
-
-    out.append(el("div", "cols", profileCard(A), profileCard(B)));
-  }
-
-  // ---------- storage & wiring ----------
-  const PROMPT = document.getElementById("prompt-src").textContent.trim();
-  document.getElementById("prompt-view").textContent = PROMPT;
-
-  const inputs = { a: document.getElementById("a"), b: document.getElementById("b") };
-  for (const k of Object.keys(inputs)) {
-    inputs[k].value = localStorage.getItem("rsc-" + k) || "";
-    inputs[k].addEventListener("input", () => localStorage.setItem("rsc-" + k, inputs[k].value));
-  }
-
-  document.getElementById("copy").onclick = async (e) => {
+  $("copy").onclick = async (e) => {
     try {
       await navigator.clipboard.writeText(PROMPT);
       e.target.textContent = "Copied";
     } catch {
-      const r = document.createRange();
-      r.selectNodeContents(document.getElementById("prompt-view"));
-      getSelection().removeAllRanges();
-      getSelection().addRange(r);
-      e.target.textContent = "Press Ctrl+C";
+      e.target.textContent = "Select the text above and copy";
     }
     setTimeout(() => e.target.textContent = "Copy prompt", 1500);
   };
 
-  document.getElementById("build").onclick = () => {
-    const err = document.getElementById("error");
-    err.textContent = "";
+  $("submit").onclick = async () => {
+    $("error").textContent = "";
+    let parsed;
+    try { parsed = parseResponse($("json").value); }
+    catch (e) { $("error").textContent = e.message; return; }
+    $("submit").disabled = true;
     try {
-      const A = parseProfile(inputs.a.value, "Person A");
-      const B = parseProfile(inputs.b.value, "Person B");
-      renderScorecard(A, B, score(A, B));
+      await db.doc("scores/" + myId).set({
+        name: parsed.name,
+        dimensions: parsed.dimensions,
+        submittedAt: Date.now()
+      });
+      $("mine-text").textContent = $("json").value.trim();
+      $("mine").hidden = false;
+      $("json").value = "";
+      setStatus("Submitted.");
     } catch (e) {
-      err.textContent = e.message;
+      $("error").textContent = "Submit failed: " + e.message;
     }
+    $("submit").disabled = false;
   };
+
+  connect();
 </script>
 </body>
 </html>
