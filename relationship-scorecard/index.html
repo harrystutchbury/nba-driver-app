@@ -38,11 +38,11 @@
 <body>
 <main>
   <h1>Relationship Compatibility Scorecard</h1>
-  <p class="sub">Two people, one AI interview each, one scorecard. Nothing is sent anywhere; everything stays in this browser.</p>
+  <p class="sub">Two people, one AI-written profile each, one scorecard. Nothing is sent anywhere; everything stays in this browser.</p>
 
   <section class="card">
-    <h2>1. Interview prompt</h2>
-    <p>Send this page to the other person. Each of you copies the prompt into your own AI chat, answers its questions, and keeps the JSON it returns.</p>
+    <h2>1. Prompt</h2>
+    <p>Each person copies the prompt into the AI assistant they already use and keeps the JSON it returns. No questions are asked; the assistant scores from what it already knows about you.</p>
     <button id="copy">Copy prompt</button>
     <pre id="prompt-view"></pre>
   </section>
@@ -66,14 +66,12 @@
   <div id="result"></div>
 </main>
 
-<script type="text/plain" id="prompt-src">I am building a relationship compatibility profile about myself. Interview me, then score me.
+<script type="text/plain" id="prompt-src">Using only what you already know about me from our past conversations and memory, write a relationship compatibility profile of me. Do not ask me any questions.
 
-Interview rules:
-- Start by asking my name.
-- Ask one question at a time, 8 to 12 questions in total.
-- Cover: how I show affection; how much closeness and how much alone time I need; how I communicate when something bothers me; whether I confront conflict, delay it, or avoid it; how open I am about feelings; whether I plan or go with the flow; what I need from a partner; my deal-breakers.
-- Ask a follow-up when an answer is vague.
-- When I say I am done, or after the last question, reply with ONLY one JSON code block. No other text.
+Rules:
+- Reply with ONLY one JSON code block. No other text.
+- Base every score on what you actually know. If you know little about a dimension, use 5 and say so in the summary.
+- Do not invent facts about me.
 
 JSON shape:
 {
